@@ -1,0 +1,1227 @@
+{
+  "source": "data/sources/livrinho-de-cifras.md",
+  "note": "Chords stripped automatically from the COMU cifras booklet. Chunks are heuristic (blank-line paragraphs, else ~4 lines). Review/edit in Biblioteca after seed import.",
+  "songCount": 110,
+  "songs": [
+    {
+      "sourceNumber": 1,
+      "title": "17 de Janeiro (simplificada)",
+      "lyricChunks": [
+        "Eu olhei a tristeza nos olhos e sorri\nMesmo quebrantado pela vida que escolhi\nDa janela eu vi\nCada estação fugir",
+        "Como as árvores eu permaneço no mesmo lugar\nNo outono, no inverno, eu espero primavera chegar",
+        "Da estrada eu quis\nRetornar pra onde parti\nDa distância avistei a alegria e a esperança\nDas migalhas que desperdiçamos, faremos jantar",
+        "Eu voltaria atrás\nPra tentar me avisar",
+        "Que o caminho será escuro\nMas que Cristo é a luz do mundo\nDeixe Ele te falar quem você é\nQue a Palavra te desfaça\nQue te afogue em Sua graça\nSó a cruz esconderá quem você não é",
+        "Eu olhei a tristeza nos olhos\nE sorri"
+      ]
+    },
+    {
+      "sourceNumber": 2,
+      "title": "A gente tem que ter",
+      "lyricChunks": [
+        "Quem só faz da vida casa e comida\nSe tranca nas paredes da vida\nNão sabe o que é viver, não sabe não\nQuem se esquece que por trás disso tudo\nExiste um mundo grande e infinito\nMas que a gente não vê, não vê mas sente",
+        "Ah...\nA vida não é só viver, não é só viver",
+        "A gente tem que ter amor\nA gente tem que ter amor."
+      ]
+    },
+    {
+      "sourceNumber": 3,
+      "title": "Alecrim",
+      "lyricChunks": [
+        "Alecrim\nAlecrim dourado",
+        "Que nasceu no campo\nSem ser semeado\nOh meu amor\nQuem te disse assim\nQue a flor do campo\nÉ o alecrim."
+      ]
+    },
+    {
+      "sourceNumber": 4,
+      "title": "Aleluia",
+      "lyricChunks": [
+        "Tão calmo como a chuva de verão\nTu me tocas e me enches de gozo\nTão suave como a brisa que aqui passa\nDeixa as graças e o amor de um esposo\nAleluia, eu te louvo e te canto por que dizes\nQue tão linda como esta benção me será a de amanhã",
+        "Tão doce como o som que vem do mar\nTu me falas prá mostrar o caminho\nTão manso que eu me calo prá escutar",
+        "Tua voz de perdão e carinho\nAleluia, eu te louvo e te canto por que dizes",
+        "Que tão linda como esta benção me será a de amanhã"
+      ]
+    },
+    {
+      "sourceNumber": 5,
+      "title": "Alegria",
+      "lyricChunks": [
+        "Porom-pom-pom...\nSenhor Deus está no meio de ti\nSenhor Deus te salva\nSobre ti se alegrará",
+        "Ele em amor te renovará\nE deixará sobre ti",
+        "*A alegria... a alegria…",
+        "*A ale-a alegria, a ale-a alegria*\n*Deixará, deixará!"
+      ]
+    },
+    {
+      "sourceNumber": 6,
+      "title": "Alfa e Ômega",
+      "lyricChunks": [
+        "Estás assentado no trono\nSempre reinando, soberano\nAnjos cantando, homens louvando\nDeus reunido com Seu povo",
+        "*Oh oh Alfa, Ômega, Cristo, Filho*\n*Oh oh vem, oh oh vem*\n*Oh oh vem, Senhor Jesus*",
+        "Ansioso espero a Sua volta\nO grande dia em que Tu virás\nEntão subiremos, contigo estaremos\nPara sempre, aleluia",
+        "*Maranata, Cristo, Filho, Mestre*\n*Oh oh vem, oh oh vem*\n*Oh oh vem, Senhor Jesus*"
+      ]
+    },
+    {
+      "sourceNumber": 7,
+      "title": "Algo Melhor",
+      "lyricChunks": [
+        "Algo com um refúgio\nUma forma de não sofrer\nSempre vi no mundo aquilo que nunca quis ver\nCercado por quatro paredes",
+        "Sem ter com quem conversar\nMe sentia tão só, parecia que nada ia mudar\nPreciso de alguém\nPreciso dizer que estou só",
+        "Não vá me dizer\nQue não existe algo melhor\nSerá que é tão difícil encontrar\nUm amor de verdade",
+        "Capaz de transformar e ver\nQue não existem grandes distâncias\nPra quem tem esperança\nDe um dia viver",
+        "Será?\nOs meus vícios não me saciam\nSolidão me leva a ruína\nNo meu peito bate um coração vazio",
+        "Não consigo mais caminhar\nNão sei o que devo fazer\nO que foi eu fiz pra isso tudo acontecer?"
+      ]
+    },
+    {
+      "sourceNumber": 8,
+      "title": "Amor Pra Mim",
+      "lyricChunks": [
+        "Se disfarço sutilmente\nMe engano ao querer\nEsconder tudo o que sinto\nE o que penso de você",
+        "Se o vazio aqui dentro\nSó aumenta sem te ver\nMinha amiga solidão\nMe ajuda a aprender",
+        "Que não dá pra confiar\nEm ninguém por aí\nAmizades verdadeiras\nNão existem por aqui\nNesse mundo tão perdido\nMe ensinaram a mentir\nSerá que existe amor pra mim?",
+        "Se me engano facilmente\nAo tentar me convencer\nQue consigo caminhar\nNão preciso de você\nNão encontro os motivos\nA razão para viver assim\nSerá que existe amor pra mim?\nOoh, ooh...",
+        "*Como evitar, um amor tão grande assim*\n*Como deixar (deixar de amar)\n*Quem sempre esteve aqui*\n*Se hoje sei, que existe amor pra mim…\n*É porque você morreu por mim*"
+      ]
+    },
+    {
+      "sourceNumber": 9,
+      "title": "Antes do Dia Acabar",
+      "lyricChunks": [
+        "Intro",
+        "Em7(9)\nE a história se repete\nNão quero um talvez\nNão quero ver o sol se por",
+        "Sozinho outra vez\nEm7(9)\nQuero ter mais uma chance\nQuero forças pra lutar\nComo faço pra poder voltar\nE de novo te encontrar?\nEu quero estar contigo.\nNão vou mais ficar distante\nQue a história se repita então,\nDe hoje em diante",
+        "Refrão\nAntes de o dia acabar\nEu quero estar com você\nQuero sentir esse amor\nAntes do sol se por\nE assim eu quero ficar\nE assim eu quero ficar",
+        "Eu quero estar contigo.\nNão vou mais ficar distante\nQue a história se repita então,\nDe hoje em diante",
+        "Antes de o dia acabar\nEu quero estar com você\nQuero sentir esse amor\nAntes do sol se por",
+        "E assim eu quero ficar (3x)\nE assim eu quero ficar"
+      ]
+    },
+    {
+      "sourceNumber": 10,
+      "title": "Aonde está o seu amor?",
+      "lyricChunks": [
+        "Capotraste na 4ª casa",
+        "F# F#7M(9)\nVocê liga a tv\nNão se entristece mais com o que vê\nEstá em todos os jornais\nMas você indiferente nada faz",
+        "Huumm... Aonde está o seu amor?\nPra onde foi?\nHuumm... De onde vem o que você sente por alguém\nQue está a sofrer por não conhecer\nAquele que po---de fazer todas as coisas?\n(2x)",
+        "Por que esconder a luz de todos os que sofrem na escuridão?\nComo pode alguém viver com Deus sem amor e sacrifícios?\nComo se acostumar com a dor e a miséria sem se comover?\nComo admitir viver pra si e dizer: Não tenho tempo pra mais nada?",
+        "Huu...Aonde está o seu amor?\nPra onde foi?\nHuu...De onde vem o que você sente por alguém\nQue está a sofrer por não conhecer\nAquele que pode fazer todas as coisas?",
+        "Lará, Lará, Lará\nLará, Lará, Lará\nLará, Lará, Laa.\nLará, Lará, Uhuu\nLará, Lará, Lará\nLará, Lará\nLará, Lará, Lará\nLará, Lará, Lará\nLará, Lará, Lará"
+      ]
+    },
+    {
+      "sourceNumber": 11,
+      "title": "Ao Sentir",
+      "lyricChunks": [
+        "Ao sentir o mundo ao meu redor,\nnada vi que pudesse ser real.\nPercebi que todos buscam paz, porém em vão.\nPois naquilo que procuram não há solução, não há solução.\nSó em Jesus a paz real eu pude encontrar.\nO seu amor pude experi- men- tar,\nme entreguei a Cristo e a vida eterna vou gozar.\nPosso ver que você não é feliz.\nVou dizer que não podes ser feliz\nse continuar a procurar em vão\nem caminhos que não trazem solução, não trazem solução.",
+        "Só em Jesus a paz real eu pude encontrar.\nO seu amor pude experi- men- tar,\nme entreguei a Cristo e a vida eterna vou gozar."
+      ]
+    },
+    {
+      "sourceNumber": 12,
+      "title": "Apenas um Segundo",
+      "lyricChunks": [
+        "A dois passos do céu,\nMergulhado em solidão\nSonhos passados que hoje já não são\nSufocado pelos erros,\nenvolto em segredos\nBusco a saída, qualquer saída",
+        "O tempo não vai voltar,\no que foi passou\nSuas lágrimas caíram\nem minhas mãos",
+        "Feche os seus olhos,\ncomece a me ouvir\nEm apenas um segundo",
+        "Te ajudarei",
+        "A lembrar quem realmente és",
+        "Cansei de promessas, não quero te ouvir\nDe agora em diante vou por mim",
+        "Há marcas que doem e não são em você\nQuando pensei que estava aqui\nEu não te encontrei",
+        "O tempo não vai voltar\no que foi passou\nSuas lágrimas caíram\nem minhas mãos",
+        "Feche os seus olhos,\ncomece a me ouvir\nEm apenas um segundo\nTe ajudarei\na lembrar quem realmente sou"
+      ]
+    },
+    {
+      "sourceNumber": 13,
+      "title": "À procura de um par",
+      "lyricChunks": [
+        "Faz frio na cidade\nA porta entre aberta\nVeste o que pode pra se aquecer\nE esquecer\nApaga a luz só quer ouvir\nA boa melodia\nE fazer calar",
+        "Tudo o que passou\nToca o telefone, atende\nNão sabe o que dizer",
+        "Escreva então\nE d'outro lado está\nAlguém que perderia horas pra te ouvir falar\nMesmo se não houver palavras ditas\nHá quem escute o seu lamento\nSem precisar dizer",
+        "Deixa a luz entrar pela janela\nE te mostrar que a esperança está\nÀ procura de um par"
+      ]
+    },
+    {
+      "sourceNumber": 14,
+      "title": "As Vezes",
+      "lyricChunks": [
+        "E7+ AM/E\nA vontade de chorar é muito grande\nE7+ AM/E\nUltimamente o sentimento é de exclusão",
+        "E7+ AM/E\nA falta de amor me trás desanimo\nPetrifica o meu pobre coração\nE7+ AM/E",
+        "As vezes penso no porque da vida\nE7+ AM/E\nComo esta dor pode um dia me deixar\nE7+ AM/E",
+        "Sei que com as minhas forças eu não posso\nSó você tem o poder pra me ajudar\nEntão vem, faz sobre mim\nA mais linda obra que vem das tuas mãos A E/G# F#M D B B7",
+        "Então vem Senhor,Fala comigo, toca minha vida, enche meu coração (2x)"
+      ]
+    },
+    {
+      "sourceNumber": 15,
+      "title": "A Voz",
+      "lyricChunks": [
+        "O sozinho e ferido, cansado e faminto que estão no escuro\nEm terras longínquas e mares distantes, a luz ressurgirá",
+        "Pois Ele é a voz que fala ao coração\nSobre esperança e um futuro além do que se pode ver\nE o Reino vem aos que esperam o Desejado das nações\nEm Seu nome a terra treme\nO reino vem",
+        "O exaltado e rico, arrogante e orgulhoso que estão no escuro\nEm mansões construídas no abuso do pobre, a luz ressurgirá",
+        "Pois Ele é a voz que fala ao coração\nSobre esperança e juízo além do que se pode ver\nE o Reino vem aos que não esperam o Desejado das nações\nEm Seu nome o inferno treme\nO reino vem",
+        "Pois Ele é a voz que fala ao coração\nSobre esperança e um futuro além do que se pode ver\nE o Reino vem aos que esperam o Desejado das nações\nEm Seu nome a terra treme\nO reino vem"
+      ]
+    },
+    {
+      "sourceNumber": 16,
+      "title": "Boa Noite, Querido Deus",
+      "lyricChunks": [
+        "Boa noite querido Deus\nEu me quero chegar a ti\nE te quero agradecer\nPelo que faz por mim",
+        "Desde Brasília,\nBelo Horizonte, São Paulo, Campinas\nRibeirão Preto, Peru, Costa Rica,\nRio de Janeiro, Te queremos louvar\nTe queremos louvar, Te queremos louvar\nTe queremos louvar, Te queremos louvar\nTe queremos amar, porque somos\nPartes de uma família, de um só pai\nDe um mesmo Senhor."
+      ]
+    },
+    {
+      "sourceNumber": 17,
+      "title": "Babalu",
+      "lyricChunks": [
+        "Eu nao sei da onde eu tirei forças mais eu consegui\neu te arranquei de vez aqui do peito!",
+        "Caminhando com o sorriso aberto eu tenho andado em paz\neu descobri que eu me amo tanto!\nE eu sempre tive um apego enorme com meus dias claros",
+        "Eu venho observando as borboletas!\nNão se preocupe se algum dia brilhe a luz da solidão\na vida sempre guarda umas surpresas!",
+        "Eu te queria tanto\nQue o seu encanto\nMe deixou confuso\nEu juro que entendi\nMais hoje eu me recuso\nPelo meu orgulho a me lembrar de ti\nNão vou dizer que nao\nVocê invade os meus sonhos sem minha permissão\nMais eu ja avisei\nPara o meu coração\nPra se lembrar de ontem\nAi ficar tranquilo",
+        "Mais se quiser saber de mim, o tempo por aqui ta meio apresado\nEu tenho dançado tanto, conversado tanto, e conhecendo por aí\nÉ tanta gente engraçada, e se um amor me laça\nNem o sol vai saber de mim...\nE meus dias vão virar amor...\nSaudade nunca vai rimar com dor...\nE meus dias todos vão virar amor...\nSaudade nunca vai rimar com dor..."
+      ]
+    },
+    {
+      "sourceNumber": 18,
+      "title": "Busca do Viver",
+      "lyricChunks": [
+        "Dm7/A Am7M(9-) F7M\nNos seus olhos é que eu pude encontrar\nO amor que transformou o meu ser",
+        "Am7M(9-) Bb7+\nSuas palavras me fizeram enxergar\nO vazio que existia em mim\nBb7+ F7M Bb7+ F7M\nMeu viver era tão triste como um deserto sem oásis",
+        "Como a flor sem o perfume nada tinha pra exalar\nDm7/A Am7M(9-) F7M\nComo foi bom conseguir entender\nQue a distância entre eu e você",
+        "Am7M(9-) Bb7+\nTerminou quando você numa cruz\nDeu sua vida por mim\nBb7+ F7M Bb7+ Bb7+\nMeu viver se transformou e vazio já não sou\nPois agora a vida eterna é o perfume que tenho pra exalar"
+      ]
+    },
+    {
+      "sourceNumber": 19,
+      "title": "Buscai Primeiro",
+      "lyricChunks": [
+        "(Intr) D F#m(#5) Bm Bm/F# G D/F# E A7\nBuscai primeiro o Reino de Deus\nE a sua justiça\nE todas as coisas vos serão acrescentadas\nAleluia, Aleluia Nem só de pão o homem viverá\nMas de toda palavra\nQue procede da boca de Deus\nAleluia, Aleluia",
+        "Batei, batei e abrir-se-vos-á\nBuscai e achareis\nPedi, pedi e dar-se-vos-á\nAleluia, Aleluia"
+      ]
+    },
+    {
+      "sourceNumber": 20,
+      "title": "Cantarei seu amor para Sempre",
+      "lyricChunks": [
+        "Dos montes correm para o mar\nTeu rio de amor por mim\nEu abrirei meu coração\nDeixando tua cura entrar",
+        "Me alegro por te pertencer\nLevantarei as minhas mãos\nO teu amor me alcança e me faz louvar-te\nCantarei teu amor para sempre",
+        "*A B (3X)\nCantarei teu amor\nMeu coração exulta\nE com alegria eu canto",
+        "Se o mundo conhecer a ti\nEle se encherá com a sua alegria\nCantarei teu amor para sempre\nCantarei teu amor"
+      ]
+    },
+    {
+      "sourceNumber": 21,
+      "title": "Chamado Cigano",
+      "lyricChunks": [
+        "Deus quando você me chamou\nPra ser algo que você sonhou\nPra mim logo eu pensei, não dá eu vou te desapontar",
+        "Dias passei sem te notar\nescolhas no umbigo meu caminho é meu prazer\ne enfim quando com a morte deparar\nserá que então é isso é que é viver.. bem",
+        "De noite no quarto aparece\nA verdade que lá for nunca tem lugar\nEm um instante quase a gente se esquece\nAmanhã tenho mais leões pra matar",
+        "Será possível você tem a razão\nPosso nessa vida encontrar satisfação\nNem precisa quebrar tanto é só ressignificar\nPorque talvez não seja\nAqui o meu lugar (x3)"
+      ]
+    },
+    {
+      "sourceNumber": 22,
+      "title": "Casa",
+      "lyricChunks": [
+        "Deus preferiu essa carne\nNão quis os templos que eu posso construir\nCom minhas mãos",
+        "Me fez casa\nEu sou morada\nLugar de Deus\nQue não está lá fora\nMas sim mora dentro de mim",
+        "Abri a porta e Ele entrou em casa.\nEstou em obras.\nEssa morada um dia será perfeição!",
+        "Deus preferiu essa carne\nNão quis os templos que eu posso construir\nCom minhas mãos, não!",
+        "Me fez casa\nEu sou morada\nLugar de Deus\nQue não está lá fora\nMas sim mora dentro de mim",
+        "A minha janela são estes olhos que brilham\nUma coisa ela mostra\nQuem a ilumina é o meu Amado\nMudando as coisas de lugar\nDentro de mim, dentro de mim",
+        "Eu sou casa\nlugar de Deus\nEle habita em mim",
+        "Lá fora é frio\nLá fora é medo\nÉ alto de monte\nDeserto, vazio",
+        "Morando em mim, Tu me aqueces\nMe ensina a ser livre\nSanto Espírito me enche de alegria"
+      ]
+    },
+    {
+      "sourceNumber": 23,
+      "title": "Como uma brasa só",
+      "lyricChunks": [
+        "Como uma brasa só\nUm grande fogo faz\nE a todos ao redor\nO seu calor trás",
+        "Assim o amor de Deus é\nQuando você sentir\nO seu imenso amor sem par\nVocê vai transmitir",
+        "Eu quero que você\nConheça a felicidade\nA qual para você\nSerá realidade."
+      ]
+    },
+    {
+      "sourceNumber": 24,
+      "title": "Conheci um Grande Amigo",
+      "lyricChunks": [
+        "(A7M - C#m - D7+)\nConheci um grande amigo Ele é filho de Deus Pai\nO Seu nome é Jesus Cristo,\nNele a gente pode confiar,\nNele a gente pode, pode confiar.\nJesus, Jesus, nele a gente pode confiar. (3x)",
+        "25- Convite à Liberdade",
+        "Ó vinde vós os povos de todas as nações,",
+        "erguei-vos e cantai com alegria,",
+        "fazei nos ares soar a nova melodia",
+        "que Jesus Cristo traz libertação.",
+        "É tempo de romper a vil escravidão",
+        "que em vós exercem homens e idéias,",
+        "é tempo de dizer que só Deus pode ser",
+        "o único Senhor da humanidade.",
+        "(Refrão)",
+        "A verdade vos libertará,",
+        "sereis em Cristo verdadeiramente livres.",
+        "Vinde todos, sim, ó vinde já",
+        "e celebrai com alegria a vossa libertação.",
+        "E vós, os oprimidos, e vós os explorados,",
+        "e vós, os que viveis em agonia,",
+        "e vós, os cegos, coxos, vós cativos, sós,",
+        "sabei que em breve vem um novo dia.",
+        "Um dia de justiça, um dia de verdade,",
+        "um dia em que haverá na terra a paz,",
+        "em que será vencida a morte pela vida",
+        "e a escravidão, enfim, acabará."
+      ]
+    },
+    {
+      "sourceNumber": 25,
+      "title": "Despertar",
+      "lyricChunks": [
+        "Quero que você desperte para vida\nPois tempo passa e só resta uma saída\nO mundo é tão frio\nE repleto de perigo\nComo é bom saber que você tem um amigo\nOlhe ao seu redor você não está sozinho\nE olhe para o céu estrelas iluminam seu caminho ( subir 1 tom para acabar)",
+        "Ele deu a vida pra você e para mim\nCom a esperança da gente ser feliz\nO tempo vai embora, não dá pra segurar\nMas no coração,seu grande amor irá ficar...."
+      ]
+    },
+    {
+      "sourceNumber": 26,
+      "title": "Destino certo",
+      "lyricChunks": [
+        "E com um sopro de vida Ele fez\nTodo o vazio desaparecer\nEntão a luz começou a existir\nMostrou pras trevas todo o seu poder",
+        "E viu que tudo aquilo era bom\nE quis povoar toda a criação\nFez do barro seu semelhante\nE hoje o homem canta essa canção",
+        "De uma costela surgiu a mulher\nNo paraíso criou-se um par\nMas de um fruto veio a tentação\nE a vaidade o levou a pecar",
+        "Fomos cobertos pela vergonha\nCondenados à dor e à aflição\nA morte era um destino certo\nMas o amor demonstrou compaixão",
+        "Na cruz tudo Ele recriou\nNa cruz nova criatura eu sou"
+      ]
+    },
+    {
+      "sourceNumber": 27,
+      "title": "Deus de Promessas",
+      "lyricChunks": [
+        "Sei que os teus olhos\nSempre atentos permanecem em mim\nE os teus ouvidos\nEstão sensíveis para ouvir meu clamor\nPosso até chorar a...\nMas a alegria vem de manhã\nÉs Deus de perto e não de longe\nNunca mudaste, tu és fiel",
+        "Deus de aliança, Deus de promessas\nDeus que não é homem pra mentir",
+        "Tudo pode passar, tudo pode mudar\nMas tua palavra vai se cumprir",
+        "Posso enfrentar o que for\nEu sei quem luta por mim\nSeus planos não podem ser frustrados\nMinha esperança está\nNas mãos do grande Eu Sou\nMeus olhos vão ver o impossível acontecer",
+        "\\[Refrão\\]"
+      ]
+    },
+    {
+      "sourceNumber": 28,
+      "title": "Deus é Real",
+      "lyricChunks": [
+        "Se eu fosse contar o que de alguém ouvi,\npoderia um detalhe esquecer.\nPois quando se conta do que não se viu\nmuita gente talvez não vá crer.",
+        "Mas o que senti com o toque da fé\ne até com os olhos da alma eu vi...\nDê um tempo e escute, verá afinal,\nque o Deus que eu achei é real.",
+        "O Deus que o mundo tão lindo criou,\nmuito amou a você e a mim.\nPor isso seu Filho ao mundo mandou\nnos trazer salvação que é sem fim.",
+        "Mas o que senti com o toque da fé\ne até com os olhos da alma eu vi...\nDeixa claro, Ele vive em meu coração\nencontrei seu perdão e a paz sem igual,\nDigo então que meu Deus é real, sim Deus é real,\né real..."
+      ]
+    },
+    {
+      "sourceNumber": 29,
+      "title": "Deus, me Ajuda",
+      "lyricChunks": [
+        "As estrelas já brilham no céu\nE eu de joelhos a te procurar\nMeu coração bate vazio\nJá não sei pra onde caminhar",
+        "Então vem, meu amigo Cristo\nEntra dentro do meu coração\nReconhece os meus sentimentos\nE me dê a solução\nDesses problemas que me causam dor\nPorque eu conheço e acredito",
+        "No seu grande amor (4x)",
+        "A [A9(7)/G](https://www.cifraclub.com.br/dicionario.acordes#)\nDeus me ajuda\n[A9(6)/F#](https://www.cifraclub.com.br/dicionario.acordes#) E\nMe mostra os seus caminhos\nA [A9(7)/G](https://www.cifraclub.com.br/dicionario.acordes#)\nDeus me ajuda\n[A9(6)/F#](https://www.cifraclub.com.br/dicionario.acordes#) E\nMe faz rumar pra vida eterna\nA [A9(7)/G](https://www.cifraclub.com.br/dicionario.acordes#)\nJunto a ti, junto a ti meu querido\n[A9(6)/F#](https://www.cifraclub.com.br/dicionario.acordes#) E\nJunto a ti, junto a ti meu querido Pai..."
+      ]
+    },
+    {
+      "sourceNumber": 30,
+      "title": "Do Alto da Pedra",
+      "lyricChunks": [
+        "Encontro e sinto, você é tudo que sonhei\nNão posso me conter\nBem mais que tudo eu quero ir\nUma vez que faz-me sentir alguém\nÉ pra todo sempre\nNão quero minha vida igual a tudo que se vê...",
+        "Em você, eu sei, me sinto forte\nCom você não temo a minha sorte\nE eu sei que isso veio de você (2X)",
+        "Do alto da pedra eu busco impulso pra saltar\nMais alto que antes\nBem mais que tudo eu quero ir\nUma vez que faz-me sentir alguém\nE é pra todo sempre\nNão quero minha vida igual a tudo que se vê",
+        "(Refrão)",
+        "De você..."
+      ]
+    },
+    {
+      "sourceNumber": 31,
+      "title": "É Preciso Ser Criança",
+      "lyricChunks": [
+        "A7M G7M\nUm dia, igual a tantos outros\nA7M G7M\nManhã de céu azul de mar\nGm7 C7\\\\9 F7M\nA terra ainda é a mesma\nE o homem não sabe encontrar",
+        "D7M B7\nA paz, a paz que vem do amor\nO amor que nunca se desfaz\nD7M B7\nE mata a guerra e a tristeza\nTristeza que é maior que a Terra",
+        "A7m G7M\nO céu pintado de arco-íris\nA7M G7M\nAnel de amor e de esperança\nG7M C7\\\\9 F7M\nMas todos estão olhando a Terra\nPro céu só olham as crianças",
+        "É preciso ser criança pra olhar o céu\nE sentir as estrelas\nD7M B7\nPra ver a lua e descobrir numa flor\nUm mundo inteiro de amor"
+      ]
+    },
+    {
+      "sourceNumber": 32,
+      "title": "Em Espírito e em Verdade",
+      "lyricChunks": [
+        "Em espírito, em verdade\nTe adoramos, te adora---mos (2X)\nReis dos reis e Senhor\nTe entregamos nosso viver (2X)",
+        "Pra te adorar, oh Rei dos reis\nFoi que eu nasci, oh rei Jesus\nMeu prazer é te louvar\nMeu prazer é estar nos átrios do Senhor\nMeu prazer é viver na casa de Deus\nOnde flui o amor"
+      ]
+    },
+    {
+      "sourceNumber": 33,
+      "title": "Encontro",
+      "lyricChunks": [
+        "Esse brilho que vem de você\nilumina todo o meu ser\nposso ver como é tão pequenino\nmeu mundo sem seu amor\nMeu caminho era tão triste, sozinho\nmas sua mão amiga me encontrou\nnas velhas pedras não vou mais tropeçar\npois a tua luz me faz enxergar.....",
+        "Que amar é a estrada certa pra andar\nQue amar é o passo certo a dar\nQue amar é o modo certo de olhar",
+        "A vida linda que você quer me dar\nViver longe já não faz mais sentido\npois em você tenho meu grande amigo\nquero dizer ao mundo que sou feliz\npois aprendi que a felicidade é......\nDar a vida como você deu\nDar a vida por alguém como eu\nDar a vida pra poder te imitar",
+        "E ver alguém ter a chance .....de te amar 3X"
+      ]
+    },
+    {
+      "sourceNumber": 34,
+      "title": "Então Se Verá",
+      "lyricChunks": [
+        "Então se verá, o filho do homem",
+        "Vindo sobre as nuvens com poder e glória (2X)\nPorque assim como um relâmpago\nQue sai do oriente e se mostra no ocidente\nHá de ser a vinda do filho do homem. (2X)"
+      ]
+    },
+    {
+      "sourceNumber": 35,
+      "title": "Espera",
+      "lyricChunks": [
+        "E7+ A7+\nTudo o que um dia desejou\nPode ser que venha acontecer\nPois tudo é possível ao que crê",
+        "E9 A7+\nTodo amor que você tem\nÉ maior que a dor da desilusão\nVirtude maior do seu coração",
+        "Espere então em Deus\nPois Ele pode realizar\nO sonho do seu coração\nE toda lágrima vai enxugar",
+        "Espere então em Deus",
+        "E9 A7+\nOs dias podem demorar\nMas nunca deixe de acreditar\nPois o Pai que está no céu\nNão te esquecerá, não te esquecerá, não te esquecerá.\nEspere então em Deus..."
+      ]
+    },
+    {
+      "sourceNumber": 36,
+      "title": "Esperar é Caminhar",
+      "lyricChunks": [
+        "Quando espero a chuva chegar\nTu vens com o teu vento\nQuando espero tua voz estrondar\nTu vens com o silêncio",
+        "Eu espero em Ti\nEmbora sem saber\nComo Tu dirás eu não sei\nMas esperarei",
+        "Quando espero o mar se abrir\nVejo os meus pés sobre as águas\nQuando espero o fogo arder\nOuço a brisa suave",
+        "Eu espero em Ti\nEmbora sem saber\nComo Tu dirás eu não sei\nMas esperarei",
+        "Mesmo sem saber como Tu dirás\nDentro de mim reinará a Tua paz\nQue me faz saber\nQue esperar em ti",
+        "É sempre caminhar (2x)"
+      ]
+    },
+    {
+      "sourceNumber": 37,
+      "title": "Espírito Santo",
+      "lyricChunks": [
+        "Num Dia comum, foi como o vento\nSoprou, bateu e entrou\nNo meu coração\nFoi duro entender\nTentei resistir\nO sopro de Deus\nQue veio pra mim\nOh, Espírito Santo\nEspírito Santo de Deus\nQue Hoje mora em mim",
+        "E os meus olhos abriram\nAbriu a porta do meu coração (2x)\nOh meu Deus\nComo é bom hoje saber\nQue o Senhor deu essa luz\nDe viver em Jesus"
+      ]
+    },
+    {
+      "sourceNumber": 38,
+      "title": "Estou Alegre",
+      "lyricChunks": [
+        "H - Estou alegre\nM - Por que estais alegre?\nH - Estou alegre\nM - Diga-me por quê",
+        "H - Estou alegre\nM - Por que estais alegre?\nIsso eu quero já saber!\nH - Vou contar-lhe\nM - Pode contar-me\nA razão de estar alegre assim\nH - Cristo um dia me salvou\nE também me perdoou\nPor isso eu alegre estou!"
+      ]
+    },
+    {
+      "sourceNumber": 39,
+      "title": "Eu Plantei",
+      "lyricChunks": [
+        "A7+\nEu plantei\nA#° Bm\nNo jardim da minha vida lindas flores",
+        "Veio o sol e queimou, veio o sol e queimou\nA suas cores e seus perfumes\nA7+\nEu tentei",
+        "A#° Bm\nColocar em meu sorriso uma mensagem\nDe amor mas ninguém, de amor mas ninguém\nSoube entender minha coragem",
+        "A7+\nMas vou continuar\nA#°\nNão importa o que aconteça",
+        "Eu vou plantar o amor, vou plantar o amor\nVou amar, vou mostrar, vou amar vou mostrar\nA quem tem ódio no coração\nQue existe um Deus de amor."
+      ]
+    },
+    {
+      "sourceNumber": 40,
+      "title": "Eu Sou a Luz do Mundo",
+      "lyricChunks": [
+        "Eu sou a luz do mundo\nVem aqui e segue-me\nSe seguir e vir vai aprender o que pode ser e fazer.",
+        "Achando o homem solitário, curando a alma com amor\nAlimentando as crianças com amor e fervor\nIluminando o mundo com a luz",
+        "Trazendo esperanças à tarefa, anunciando o nascimento do bebê\nTrazendo alegria aos corações dos velhos\nIluminando o mundo com a luz",
+        "Libertando o prisioneiro da escuridão,\najudando o povo a se entender\nReconstruindo as nações com boa vontade\nIluminando o mundo com a luz."
+      ]
+    },
+    {
+      "sourceNumber": 41,
+      "title": "Exceção",
+      "lyricChunks": [
+        "Se o vento faz desenho\nTraz na terra a poesia de um por vez\nPelo sopro que respira o nariz\nSabes do bom que é melhor se for de três",
+        "Vê você, que nasce a liberdade\nDe um amor que encolhe muros\nRompe grades, rompe grades",
+        "Por querer ter assim\nPor inteiro e não por direito",
+        "Onde estava você quando me convenci\nQue era apenas exceção\nQuando as mãos tentaram cobrir\nA nudez do coração\nQuando então experimentei o medo",
+        "Se de escolhas se prefere o risco antigo\nPor julgar que provar do gosto de andar sozinho\nÉ ter nas mãos caminhos retos de destinos\nMas se descobre então em chão desconhecido",
+        "Onde estava você quando me convenci\nQue era apenas exceção\nQuando as mãos tentaram cobrir\nA nudez do coração\nSe era apenas exceção\nPorque as mãos tentaram cobrir\nA nudez do coração"
+      ]
+    },
+    {
+      "sourceNumber": 42,
+      "title": "Faça Valer a Pena",
+      "lyricChunks": [
+        "Não entregue a sua vida\nNão entregue a sua vida\nSe não for pra Jesus Cristo",
+        "Lute por uma vida, Lute por uma vida\nCada vez melhor\nCada vez mais perto de Cristo",
+        "E existem vários caminhos\nAos quais você pode seguir\nMas o único e verdadeiro\nNo coração você vai sentir",
+        "Saia da solidão\nFaça valer a pena\nEle é a solução\nEle é a vida plena",
+        "Vá de encontro a Cristo\nA Jesus de amor\nEle quer ser seu amigo\nEle quer te livrar da dor",
+        "Ele te chama pelo nome\nEle quer te levar pra Deus\nE por luz no seu viver (2x)",
+        "Só entregue a sua vida\nPra quem quer te levar pra Deus\nJesus Cristo Salvador\nEle quer te levar pra Deus (2x)"
+      ]
+    },
+    {
+      "sourceNumber": 43,
+      "title": "Festa na Aldeia",
+      "lyricChunks": [
+        "Linda festa nós faremos\nQuando nós formos brincar\nOs sinos da nossa aldeia tocarão até cansar\n*O sininho: dililim dim dim*",
+        "*O sinão: dololom dom dom*\n*A rabeca: fia fia*\n*E o trombone: pororom pom pom*"
+      ]
+    },
+    {
+      "sourceNumber": 44,
+      "title": "Glória para Sempre",
+      "lyricChunks": [
+        "Glória prá sempre ao cordeiro de Deus\nA Jesus o Senhor ao Leão de Judá\nA raiz de Davi que venceu e o livro abrirá\nO céu, a terra e o mar\nE tudo o que neles há\nO adorarão e confessarão\nJesus Cristo é o Senhor",
+        "Ele é o Senhor, Ele é o Senhor\nRessurrecto dentre os mortos Ele é o Senhor\n2 x\nTodo joelho se dobrará toda língua confessará,\nQue Jesus Cristo é o Senhor"
+      ]
+    },
+    {
+      "sourceNumber": 45,
+      "title": "Grão de Trigo",
+      "lyricChunks": [
+        "O Senhor, o bom pai\nSoberano, és um Deus de amor",
+        "Puro e santo, justo e pleno\nO Senhor mudou o meu viver",
+        "Teu espírito ele enviou\nE me fez renascer",
+        "Uma nova semente Ele plantou\nE agora Ele a faz crescer",
+        "Meu desejo é te honrar, te agradar\nMinha vontade é te servir\nPra sempre... pra sempre",
+        "Quero ser o grão de trigo\nQuero ser o sal da terra\nQuero amar o Deus vivo\nE seguir pra vida eterna"
+      ]
+    },
+    {
+      "sourceNumber": 46,
+      "title": "Hebreus I",
+      "lyricChunks": [
+        "Tendo Deus outrora falado\nMuitas vezes de muitas maneiras\nAos nossos pais pelos profetas\nHoje nos fala em Jesus\né o herdeiro de todas as coisas\nCriador de tudo o que ha\nGloria de Deus, luz nas alturas\nTodo sustento é Jesus",
+        "Dai gloria a Cristo que\nLimpa os pecados\nDai gloria a Cristo que\nReina com Deus"
+      ]
+    },
+    {
+      "sourceNumber": 47,
+      "title": "Jeito de Amar",
+      "lyricChunks": [
+        "`E|-------------------------------------------------------|`\n`B|--3----0--3--1--0—---1—---0--3--1--0----1--0--3--1--0--|`\n`G|-------------------------------------------------------|`\n`D|-------------------------------------------------------|`\n`A|----------------------------------------3--3—-3--3--3--|`\n`E|--3----3--3--3--3----1—---1--1--1--1-------------------|`",
+        "Tenho procurado a paz\nLuto pra ser feliz\nSem caminho certo para andar",
+        "Tudo o que a gente sempre quis\nUm jeito de ser feliz\nPagando alto pra viver",
+        "Do jeito que o mundo quer (2x)",
+        "Tudo pode acontecer\nBasta a gente perceber\nO jeito dele nos amar\nNada poderá apagar\nAs marcas que ele recebeu\nMorrendo em nosso lugar",
+        "Com um jeito doce e tão sério\nEle nos cativou\nE nos deu a vida plena\nPlena no amor (2x)",
+        "Do amor de Deus, do amor de Deus"
+      ]
+    },
+    {
+      "sourceNumber": 48,
+      "title": "Jogo da Vida",
+      "lyricChunks": [
+        "Sei que pra você tudo tem um valor\nE não importa qual a dimensão\nPois uma palavra, um gesto, uma canção\nTem a força para abrir seu coração",
+        "Quantas noites no silêncio do seu quarto",
+        "Esperou alguém te procurar\nDesejando ouvir o som das palavras\nSentir a força daquele olhar\nQue traga alegria e paz ao seu coração\nQue traga alívio imediato\nPra dor da solidão",
+        "Então venha, participe deste time\nQue da valor as coisas que\nO coração exige\nVenha vamos juntos este jogo ganhar\nGolear a solidão.... e comemorar"
+      ]
+    },
+    {
+      "sourceNumber": 49,
+      "title": "Leão da Tribo de Judá",
+      "lyricChunks": [
+        "Ele é o leão da tribo de Judá\nJesus tomou nossas cadeias e nos libertou\nEle é a rocha da nossa vitória\nÉ a nossa força em tempo de fraqueza",
+        "Uma torre em tempo de guerra\nOh, esperança de Israel."
+      ]
+    },
+    {
+      "sourceNumber": 50,
+      "title": "Louco Amor",
+      "lyricChunks": [
+        "O amor mais louco do mundo\nDá atenção a quem não presta\nSorri pra quem a maioria detesta\nPerdoa quando nada mais resta",
+        "O amor mais louco do mundo\nDiz sim quando devia dizer não\nQue ao invés de fugir estende a mão",
+        "Esse amor me faz novo de novo\nA cada manhã\nOnde se morre pra nascer",
+        "O amor, louco é o amor\nDesfaz a dor, transformando tudo\nO amor, não há outro\nComo o amor mais louco do mundo",
+        "Que abraça quem não merece\nQuem sente nunca se esquece\nE espera quem não quer voltar\nQue escuta quem já se calou\nE luta por quem se cansou\nQue faz de tudo por você",
+        "O amor, louco é o amor\nDesfaz a dor, transformando tudo\nO amor, não há outro\nComo o amor mais louco do mundo"
+      ]
+    },
+    {
+      "sourceNumber": 51,
+      "title": "Lugar sem fim",
+      "lyricChunks": [
+        "Capotraste na 2 casa",
+        "Vou pra um lugar sem fim\nF7+\nOnde há sol no anoitecer",
+        "Onde a vida é um mar de calma\nVou, pois lá é o meu lugar\nF7+ D\nPrimavera, trampolim pra aquecer meu coração",
+        "Enquanto te espero voltar\nCaminho olhando o céu estrelado",
+        "Num mundo onde o amor se pode tocar\nEnquanto te espero voltar\nMe abraça olhando o céu estrelado\nNum mundo onde o amor se pode tocar"
+      ]
+    },
+    {
+      "sourceNumber": 52,
+      "title": "Memórias de um Narciso",
+      "lyricChunks": [
+        "Deixo a vida me levar aonde ela quiser\nBoto a culpa no destino, no fim vai tudo se acertar\nSe estou triste abro um whisky, devo ter um bom motivo\nSe não tenho, invento hoje eu só quero me livrar de mim",
+        "Estou preso em meio a um labirinto cheio de espelhos\nO meu mundo gira em torno das vontades que eu tenho\nEstou imerso em um sistema que me diz: -você é livre!\nMas no fundo o desejo pela liberdade não cessou",
+        "Que eu sou escravo do consumo desse amor por mim\nEu sou escravo sem saber que sou assim (2x)",
+        "No fundo eu me cansei, de me relacionar, comigo\nE eu escrevo aqui as últimas memórias de um narciso\nVou procurar a paz, que não se encontra em mim\nPor que essa plenitude não se pode achar em al-guém co-mo eu",
+        "Que sou escravo do consumo desse amor por mim\nEu sou escravo sem saber que sou assim\nEu sou escravo do consumo desse amor por mim\nO amor não pode ser tão egoísta assim"
+      ]
+    },
+    {
+      "sourceNumber": 53,
+      "title": "Meu Nome Meu Sangue",
+      "lyricChunks": [
+        "Eu saí de casa e me desfiz de tudo o que é meu\nNessa vida tudo o que eu já fiz foi por você\nTodo dia, toda hora eu penso no que fazer\nPra mostrar todo esse amor que tenho\nMas você se escondeu de mim\nFugiu de casa\nEu não vou desistir",
+        "Teu silêncio escondido não me impede de ver\nUm desejo reprimido de sobreviver\nCada passo nesse espaço me faz entender\nCada gota do meu sangue pode te trazer\nMais perto do meu coração\nPerto do que eu mais sonhei pra você",
+        "Meu nome, meu sangue eu te entreguei\nMeu mundo, meu tudo é ter você\nMeu nome, meu sangue é o que eu deixei\nMeu mundo, meu tudo é te fazer viver",
+        "Fui traído, humilhado, desprezado de mais\nPerseguido, fui ferido, tudo por você\nCada prego que perfura a minha mão\nÉ uma gota do meu sangue que vai te trazer\nMais perto do meu coração\nPerto do que eu mais sonhei pra você",
+        "Mas você se escondeu de mim\nD#°\nFugiu de casa\nE eu não vou desistir",
+        "Refrão"
+      ]
+    },
+    {
+      "sourceNumber": 54,
+      "title": "Meu Universo",
+      "lyricChunks": [
+        "Que sejas meu universo\nNão quero dar-te só um pouco do meu tempo\nNão quero dar-te um dia apenas da semana",
+        "Que sejas meu universo\nNão quero dar-te as palavras como gotas\nQuero que saia um dilúvio de bênçãos da minha boca",
+        "Que sejas meu universo\nQue sejas tudo o que sinto e o que penso\nQue de manhã seja o primeiro pensamento\nE a luz em minha janela\nQue sejas meu universo\nQue enchas cada um dos meus pensa.........mentos\nQue a tua presença e o teu poder seja o alimento\nJesus esse é o meu desejo",
+        "Que sejas meu universo\nC9 D4/F#G\nNão quero dar-te só uma parte dos meus anos\nTe quero dono do meu tempo e dos meus planos\nQue sejas meu universo\nNão quero a minha vontade, quero agradar-te\nE cada sonho que há em mim quero entregar-te",
+        "(Refrão)"
+      ]
+    },
+    {
+      "sourceNumber": 55,
+      "title": "Muitos Virão te Louvar",
+      "lyricChunks": [
+        "D D7M [D4(6)](https://www.cifraclub.com.br/dicionario.acordes#) D9(7M) D D7M G\nDe todas as tribos, povos e raças muitos virão te louvar\nD D7M [D4(6)](https://www.cifraclub.com.br/dicionario.acordes#) D9(7M) Em G A4 A\nDe tantas culturas, línguas e nações no tempo e no espaço virão te adorar",
+        "Bendito seja sempre o Cordeiro\nFilho de Deus, Raíz de Davi,\nBendito seja o seu Santo nome\nD7M [D4(6)](https://www.cifraclub.com.br/dicionario.acordes#) D9(7M)\nCristo Jesus, presente aqui.",
+        "Lá, lá, lá, ia, lá, ia, lá, lá, iá,\nD D7M [D4(6)](https://www.cifraclub.com.br/dicionario.acordes#) D9(7M) D D7M G\nRemidos, comprados, grande multidão muitos virão te louvar.\nPovo escolhido, teu Reino e Nação no tempo e no espaço virão te adorar",
+        "Bendito seja sempre o Cordeiro\nFilho de Deus, Raíz de Davi,\nBendito seja o seu Santo nome\nD7M [D4(6)](https://www.cifraclub.com.br/dicionario.acordes#) D9(7M)\nCristo Jesus, presente aqui.",
+        "D D7M [D4(6)](https://www.cifraclub.com.br/dicionario.acordes#) D9(7M) D D7M G E a nós só nos cabe tudo dedicar oferta suave ao Senhor\nD D7M [D4(6)](https://www.cifraclub.com.br/dicionario.acordes#) D9(7M) Em G A4 A\nDons e talentos queremos consagrar a vida no teu altar, pra teu louvor.",
+        "Bendito seja sempre o Cordeiro\nFilho de Deus, Raíz de Davi,\nBendito seja o seu Santo nome\nD7M [D4(6)](https://www.cifraclub.com.br/dicionario.acordes#) D9(7M)\nCristo Jesus, presente aqui."
+      ]
+    },
+    {
+      "sourceNumber": 56,
+      "title": "Não Consigo Resistir",
+      "lyricChunks": [
+        "*Passagem 1:\n[*A4/Bb*](https://www.cifraclub.com.br/dicionario.acordes#) - [G#m9/Bb](https://www.cifraclub.com.br/dicionario.acordes#) - [Bb9](https://www.cifraclub.com.br/dicionario.acordes#)\n*na seguinte forma:\n[A4/Bb](https://www.cifraclub.com.br/dicionario.acordes#) [G#m9/Bb](https://www.cifraclub.com.br/dicionario.acordes#) [Bb9](https://www.cifraclub.com.br/dicionario.acordes#)\ne ------5---------4----------0-------------------------------------\nB ------0---------0----------0-------------------------------------\nG ------6---------6----------6-------------------------------------\nD ------7---------7----------7-------------------------------------",
+        "*Passagem 2:\n*D7M - D - D9*",
+        "(passagem 1\\)\nVejo sua mão querendo me tocar\n(passagem 2\\)\nOs seus olhos não param de me procurar",
+        "(passagem 1\\)\nSei da imensidão do seu amor\n(passagem 2\\)\nMas está tudo errado, tudo errado",
+        "(passagem 1\\)\nPorque eu corro na direção contrária\n(passagem 2\\)\nCorro na direção",
+        "(passagem 2\\)\nEscondo-me atrás do silêncio",
+        "(passagem 1\\) e (passagem 2\\)\nQue não tenho forças pra quebrar",
+        "Mesmo assim eu vejo estrelas\nVindo em minha direção\nTentando me buscar pra ti\nNa grande imensidão\ndo seu amor sem fim",
+        "Eu não consigo resistir, eu não consigo resistir"
+      ]
+    },
+    {
+      "sourceNumber": 57,
+      "title": "Na contramão",
+      "lyricChunks": [
+        "C#7M G#7M 2x",
+        "C#7M\nParece até loucura quando falo de amor\nG#7M\nQuem não conhece a luz não sabe o que é escuridão\nC#7M\nViver na contramão do mundo soa tão estranho\nG#7M\nO fato é que não ter raiz aqui me leva à paz\nA#m7 D#7/9\nQue excede todo entendimento\nG#7M\nQue pega esse momento e guarda na memória\nA#m7 D#9/7 G#7M\nFaz-me ver a realidade antes distorcida por falta de luz.\nC#7M G#7M C#7M G#M7\nLuuuuuuuuuuuuuz, Luuuuuuuuuuuuuuz",
+        "Luz que vem iluminar\nOs becos do meu coração\nNão quero mais andar por mim eee\nÓ luz! Que em mim faz refletir\nAtrai os que ainda estão tão cegos de sofrer em vão,\nSobrevivendo sem vida"
+      ]
+    },
+    {
+      "sourceNumber": 58,
+      "title": "Não Dá pra Negar",
+      "lyricChunks": [
+        "Quantas vezes preciso olhar pra traz\nPra perceber que minha vida sem você não faz mais\nSentido algum, nenhum caminho a seguir",
+        "Que havia apenas um vazio a me consumir",
+        "Se uso máscaras, se disfarço\nSe eu peco, se eu caio\nQuando percebo teu amor me envergonho demais\nQuando te vejo lá na cruz de braços estendidos a me receber\nÉ a tua paz que eu quero viver",
+        "Não dá pra negar já são marcas no tempo\nQuando estou ao seu lado e o Senhor a me abençoar\nVirtudes, defeitos, caprichos, meu jeito\nNão há nada que impeça o teu amor de atuar",
+        "Não quero mais viver como antes\nVou me despir e abandonar\nO velho homem que existia em mim\nUm novo homem vou me tornar",
+        "(na segunda vez que cantar o refrão, subir 1 tom)"
+      ]
+    },
+    {
+      "sourceNumber": 59,
+      "title": "Não Tenhas",
+      "lyricChunks": [
+        "Não tenhas sobre ti",
+        "Um só cuidado qualquer que seja\nPois um somente um\nSeria muito para ti",
+        "É meu somente meu todo trabalho,\nE o seu trabalho 2 x Refrão\nÉ descansar em mim",
+        "Não temas quando enfim\nTiveres que tomar decisão\nEntrega tudo a mim\nConfia de todo coração",
+        "É meu somente meu todo trabalho,\nE o seu trabalho 2 x Refrão\nÉ descansar em mim"
+      ]
+    },
+    {
+      "sourceNumber": 60,
+      "title": "Nas Estrelas",
+      "lyricChunks": [
+        "Nas estrelas vejo a sua mão e no vento ouço a sua voz\nDeus domina sobre a terra e o mar, o que Ele é prá mim?\nEu sei o sentido do Natal, pois na história tem o seu lugar\nCristo veio para nos salvar, o que Ele é prá mim?",
+        "Até que um dia seu amor eu senti, sua imensa graça recebi\nDescobri então que Deus não vive longe lá no céu,\nsem se importar comigo\nMas agora ao meu lado está, cada dia sinto seu cuidar",
+        "Ajudando-me a caminhar, tudo Ele é prá mim.\nJesus prá mim. Tudo Ele é prá mim"
+      ]
+    },
+    {
+      "sourceNumber": 61,
+      "title": "Noites Sombrias",
+      "lyricChunks": [
+        "Eu não vou mudar\nFoi assim que eu falei\nQuero Te deixar\nQuando então a dor\nTomou conta de mim\nNão quis mais me esforçar pra sentir\nAquilo que faz viver",
+        "Derramei quase um mar\nPor não querer Te contar\nTudo que eu fiz\nSem nos respeitar\nFoi aí que eu vi\nO amor invadir\nReconquistar a vida que eu quase perdi\nO que é difícil entender",
+        "O que volta sempre a acontecer\nMesmo sabendo\nQue eu não vou encontrar em outro lugar\nNunca\nAquilo que faz viver"
+      ]
+    },
+    {
+      "sourceNumber": 62,
+      "title": "Noites Traiçoeiras",
+      "lyricChunks": [
+        "Deus está aqui nesse momento",
+        "Sua presença é real em meu viver\nEntregue sua vida, seus problemas\nFale com Deus, ele vai ajudar você ô ô",
+        "Deus te trouxe aqui\nPara aliviar os seus sofrimentos ô ô",
+        "É ele o autor da fé\nDo principio ao fim\nDe todos os tormentos",
+        "E ainda se vier noites traiçoeiras\nSe a cruz pesada for, Cristo estará contigo\nO mundo pode até fazer você chorar\nMas Deus te quer sorrindo (2x)"
+      ]
+    },
+    {
+      "sourceNumber": 63,
+      "title": "Nunca é Tarde",
+      "lyricChunks": [
+        "Cada vez que me fazem pensar\nOnde é que minha vida vai dar\nCada vez que começo a sentir\nO vazio dentro de mim",
+        "Emoções me revelam a dor\nUm mundo frio, sem graça e sem cor\nPelo caminho esqueci\nO verdadeiro sentido do amor",
+        "Toda vez que me fazem lembrar\nA vida que eu deixei de viver\nTudo que deixei de ganhar\nSe estivesse com você",
+        "Razão que amarra os meus pés\nE me impedem de ir mais além\nCom vendas em meu coração\nDos meus medos ainda refém",
+        "Será que é tarde pra voltar\nReconhecer os erros meus\nApagar o que se foi\nRecomeçar e reaprender a viver",
+        "Esquecer o que passou\nNotar aquilo que mudou\nNão fingir estar tão bem\nVazio e sem ninguém",
+        "Andar ao lado seu\nMudar aquilo que é meu\nDeixar o meu passado\nE viver..."
+      ]
+    },
+    {
+      "sourceNumber": 64,
+      "title": "O Homem que Bebeu do Cálice",
+      "lyricChunks": [
+        "(Cm/Eb/G#/ Cm Bb7)\nEm uma cruz, o céu em trevas\nEstava entregue o homem santo\nComo um maldito, sobre o madeiro\nO profeta e o carpinteiro",
+        "(Cm/Eb/G#/ Cm Bb7)\nTodos olhando, escarnecendo\nO homem que bebeu do cálice\nDa amargura, do sofrimento\nE que leva pra longe do Pai",
+        "(Cm/Eb/G#/ Cm Bb7)\nA vida se inicia com a morte do Messias\nO verdadeiro sacrifício marca o início\nA nova era, o recomeço após a ascensão\nOutros doze personagens continuam a missão",
+        "(Cm/Eb/G#/ Cm Bb7)\nLevando o arrependimento\nAos quatro cantos do planeta\nSem lugar para o silêncio, se alegrando por sofrer\nPelo amor ao Salvador, Jesus Cristo redentor\nDe peito aberto para a dor, estendido em uma cruz\nEstava entregue sem engano, eterno e soberano\nO senhor contemporâneo de todas as datas",
+        "(Cm/Eb/G#/ Cm Bb7)\nEm todos os anos está sempre em ação\nSerá sempre um exemplo da perfeita comunhão\nDe eternidade em eternidade\nO senhor da humildade\nNos mostra a saída para cada armadilha\nHoje é nossa missão, vamos vencer essa luta\nSei que um dia ela acaba\nMas a história continua e hoje em dia",
+        "(Cm/Eb/G#/ Cm Bb7)\nTodos olhando, escarnecendo\nO homem que bebeu do cálice\nDa amargura, do sofrimento\nE que leva pra longe do Pai",
+        "(Cm/Eb/G#/ Cm Bb7)\nAo terceiro dia foi quando ressuscitou\nNão está mais morto foi assim que triunfou\nÀ semelhança da sua morte, fomos crucificados\nO sangue derramado que lavou nossos pecados",
+        "(Cm/Eb/G#/ Cm Bb7)\nEssa é a mensagem que hoje nem todos crêem\nPelo contrário ignoram o nazareno de Belém\nMas é fato, ele vive, ninguém pode negar isso\nA verdade e a vida só estão em Jesus Cristo",
+        "E ainda assim..",
+        "(Cm/Eb/G#/ Cm Bb7)\nCom um vazio dentro do peito\nNão aceitam o homem que bebeu do cálice\nDa amargura, do sofrimento\nE que leva pra longe do Pai",
+        "(Cm/Eb/G#/ Cm Bb7)\nO mundo frio e escuro, não traz a liberdade\nEscravo do pecado, verdadeira identidade\nDe um povo submisso ao senhor da potestade\nPoder, dinheiro e sexo, essa é a realidade",
+        "(Cm/Eb/G#/ Cm Bb7)\nEu sei que não te agrada, a verdade às vezes dói\nMas também já fui assim, sei que não é o fim\nCristo está à porta e bate no seu coração\nEntão abra e receba a sua salvação",
+        "(Cm/Eb/G#/ Cm Bb7)\nO Santo Espírito, a vida eterna\nA herança, a promessa\nAgora fazes parte do reino\nEstás perto do Pai, estás perto do Pai."
+      ]
+    },
+    {
+      "sourceNumber": 65,
+      "title": "O Maior Artista",
+      "lyricChunks": [
+        "Não sei bem por que, mas me sentia tão só\nBuscava a liberdade em poesia sem voz\nTinha um peso na alma, vivia na escuridão",
+        "Não sei bem por que, mas me sentia tão só\nBuscava a liberdade em poesia sem voz\nTinha um peso na alma, vivia na escuridão\nE não percebia que tinha que abrir meu coração",
+        "Até que te encontrei e tudo fez sentido\nMinha alma hoje em paz\nse eleva no seu amor infinito!",
+        "Você é o maior artista que recriou o meu ser\nSalvador, Senhor e amigo, minha liberdade é você\nNunca vou me esquecer que me ensinou a voar\nFeito uma águia no céu, descobrindo o que é amar",
+        "Te aceito, te sirvo, te louvo, te amo oh Jesus!\nTe aceito, te sinto, me entrego, te amo oh Jesus!"
+      ]
+    },
+    {
+      "sourceNumber": 66,
+      "title": "O Meu Louvor",
+      "lyricChunks": [
+        "O meu louvor é fruto do meu amor por ti, Jesus\nDe lábios que confessam o teu nome",
+        "É fruto de tua graça e da paz que encontro em ti\nE do teu Espírito que habita em mim\nQue habita em mim",
+        "Ainda que as trevas venham me cegar\nAinda que os montes desabem sobre mim\nMeus lábios não se fecharão\nPra sempre hei de Te louvar",
+        "O meu louvor é fruto do meu amor por ti, Jesus\nDe lábios que confessam o teu nome",
+        "É fruto de tua graça e da paz que encontro em ti\nE do teu Espírito que habita em mim\nQue habita em mim",
+        "Ainda que cadeias venham me prender\nAinda que os homens se levantem contra mim\nMeus lábios não se fecharão\nPra sempre hei de Te louvar\nPra sempre hei de Te louvar"
+      ]
+    },
+    {
+      "sourceNumber": 67,
+      "title": "O Tempo",
+      "lyricChunks": [
+        "O vento toca o meu rosto\nMe lembrando que o tempo vai com ele\nLevando em suas asas os meus dias\nDesta vida passageira\nMinhas certezas, meus conceitos\nMinhas virtudes, meus defeitos",
+        "Nada pode detê-lo\nO tempo se vai, mas algo sempre guardarei\nO teu amor, que um dia eu encontrei",
+        "Os meus sonhos, o vento não pode levar\nA esperança, encontrei no teu olhar\nOs meus sonhos, a areia não vai enterrar\nPorque a vida recebi ao te encontrar",
+        "Nos teus braços não importa o tempo\nSó existe o momento de sonhar (de sonhar)\nE o medo que está sempre à porta\nQuando estou com você, ele não pode entrar",
+        "O tempo se vai, mas algo sempre guardarei\nO teu amor, que um dia eu encontrei",
+        "Refrão"
+      ]
+    },
+    {
+      "sourceNumber": 68,
+      "title": "Obrigado, Senhor",
+      "lyricChunks": [
+        "Obrigado, Senhor\nPor ter respondido as perguntas que eu fiz\nPor ter me dado uma vida assim tão feliz\nObrigado, Senhor",
+        "Lá do alto do céu até o fundo do mar\nPelo dia, pela noite\nPelos bosques e montanhas\nEu te quero louvar, eu te louvo Senhor",
+        "Eu liberto estou pelo Seu grande amor\nE agora minha vida é um canto de louvor\nEu te louvo Senhor, laiala..."
+      ]
+    },
+    {
+      "sourceNumber": 69,
+      "title": "Oh When the Saints",
+      "lyricChunks": [
+        "Oh when the saints (Oh when the saints)\nGo marching in (go marching in)\nOh when the saints go marching in\nOh Lord I want to be in that number\nOh when the saints go marching in",
+        "Oh when the stars (Oh when the stars)\nbegin to fall (begin to fall)\nOh when the stars begin to fall\nOh Lord I want to be in that number\nOh when the stars begin to fall"
+      ]
+    },
+    {
+      "sourceNumber": 70,
+      "title": "Olhos no Espelho",
+      "lyricChunks": [
+        "Vê seus olhos no espelho\nPor fora um herói, por dentro um ladrão\nVê, só resta em você\nNos poucos amigos, motivos em vão\nViu, desacreditado\nNum mundo queimado por ser o que é\nVai, tão longe do pai\nPensando e chorando sua falta de fé",
+        "Sai dessa revolta, pensa e volta\nQuebra os teus grilhões\nDeus tem vida plena\nVale a pena retornar e ver\nVer o amor antigo, o abraço amigo\nA festa começar\nPois arrependido mais um filho volta ao lar"
+      ]
+    },
+    {
+      "sourceNumber": 71,
+      "title": "Palavra Antiga",
+      "lyricChunks": [
+        "No acaso ia, não vou mais\nVou pela fé na tua voz\nQue soará todos os dias\nMe tirando o medo",
+        "Por Teu amor, na Tua paz\nTu sabes todos meus segredos\nA noite chegará ao fim\nE o dia vem clareando",
+        "Oh, vem\nDeus vem\nOh, vem\nDeus vem sobre nós\nVai raiar o sol\nVai raiar outra vez\nIrá aquecer corações\nA luz trará um novo alvorecer\nSobre nós",
+        "Oh vem",
+        "No acaso ia, não vou mais\nVou pela fé na tua voz\nPalavra antiga, verbo\nGuia-nos no Teu caminho",
+        "Por Teu amor, na Tua paz\nTu sabes todos meus segredos\nA noite chegará ao fim\nE o dia vem clareando",
+        "Oh, vem\nDeus vem\nOh, vem\nDeus vem sobre nós",
+        "Vai raiar o sol\nVai raiar outra vez\nIrá aquecer corações\nA luz trará um novo alvorecer\nSobre nós"
+      ]
+    },
+    {
+      "sourceNumber": 72,
+      "title": "Pelos Dedos",
+      "lyricChunks": [
+        "As mãos que apertam\nEscorrem pelos dedos\nDas mãos que esfregam\nComo quem limpa o medo\nAs mãos que esmurram\nUm corpo indefeso",
+        "Que exibe marcas rubras\nDe quem sozinho leva\nA culpa",
+        "Por um beijo vendido\nO mundo inteiro comprado\nPor uma escolha, um desejo\nSuor e sangue pingado",
+        "Suor e sangue\nE se eu me atiro ao mar\nSe eu mergulho fundo louco e pra poder te encontrar!",
+        "E tudo o que eu mais quero enfim\né falar...\nTe amo\nAs mãos que estendem\nComo quem abraça o mundo\nE as mãos vendidas\nQue iam de amor profundo\nAs mãos que julgam\nSem apontar o dedo\nDas mãos que enfim encontram\nMas um joelho\ndobrado\nMesmo sendo traído\nO mundo inteiro comprado\nPor uma escolha, um desejo\nUm alto preço foi pago",
+        "Suor e sangue\nE se eu me atiro ao mar\nSe eu mergulho fundo louco e pra poder te encontrar!",
+        "E tudo o que eu mais quero enfim\né falar..."
+      ]
+    },
+    {
+      "sourceNumber": 73,
+      "title": "Perfeito Amor",
+      "lyricChunks": [
+        "Se todos vivessem o amor\nComo Deus o criou\nO amor que não guarda rancor\nTudo espera e suporta a dor (2x)",
+        "Se não houver amor\nNão vale apena viver\nO verdadeiro amor\nSó vive quem anda com Deus",
+        "O amor de Deus pra sempre eu quero viver\nPerfeito amor\nEterna essência de Deus (2x)",
+        "Se não houver amor\nNão vale apena viver\nO verdadeiro amor\nSó vive quem anda com Deus",
+        "Refrão (4x)"
+      ]
+    },
+    {
+      "sourceNumber": 74,
+      "title": "Poesia",
+      "lyricChunks": [
+        "Me inspira, poesia\nMe mostra a essência da vida\nDisfarço, a solidão escondida\nCantando essa melodia vazia\n(2x)",
+        "Meu pai, será que podemos conversar?\nEstive longe mas agora eu quero voltar\nNão consegui viver sem você\nTemendo tudo aquilo que está na TV",
+        "Não posso viver assim sem esperança\nQuerendo um dia voltar a ser criança\nMeu pai, trago a saudade de te ter como amigo\nDe buscar teu abraço querendo um abrigo",
+        "Mas eu carrego no peito um amor insaciável\nTão inconstante quanto aquilo que se diz provável\nDe um dia vir a acontecer",
+        "Refrão",
+        "Meu filho, eu vim aqui te dizer\nNão foi atoa que eu criei você\nEntão vá viver, realizar um propósito\nSe enxergue no outro e não em si próprio",
+        "O que seria de você sem meu amor?\nO que seria do mundo sem tanto temor?",
+        "O que seria da calma sem a coragem, enfim?\nO que seria de você sem mim?",
+        "Refrão"
+      ]
+    },
+    {
+      "sourceNumber": 75,
+      "title": "Por Isso Reina",
+      "lyricChunks": [
+        "O Rei da glória, o Rei dos reis, Senhor dos senhores, soberano Deus\nÉ Jesus, é Jesus, é Jesus",
+        "Desceu da glória, e homem se fez, varão de dores, servo sofredor\nPadeceu, sim Jesus padeceu.",
+        "Sim, Cristo entregou sua vida, de forma espontânea Ele a deu\nNinguém poderia obrigá-lo, foi seu próprio amor que o moveu",
+        "Por isso reina, acima dos céus e tem o seu nome capaz de nos salvar\nÉ Jesus, é Jesus, só Jesus",
+        "Virá em breve, o Rei dos reis, vestido em glória, com todo o seu poder\nVoltará, meus Jesus voltará."
+      ]
+    },
+    {
+      "sourceNumber": 76,
+      "title": "Por onde for",
+      "lyricChunks": [
+        "O tempo se vai, não consigo entender\nQuem eu sou, pra que sirvo, se nasci pra sofrer\nQuem poderá me explicar",
+        "Persisti, já não estou mais sozinho\nConsegui, encontrei o caminho\nCristo entrou e tomou conta de mim",
+        "Sofrendo no madeiro, pregado na cruz\nMas olhou pro futuro, satisfez-se Jesus\nViu feliz o meu rosto por tudo o que fez por mim",
+        "Só em ti, é que tenho esperanças\nNa cruz eu deixei todas as minhas lembranças",
+        "Do velho homem que existia em mim",
+        "Já escolhi, tomarei minha cruz\nVou te seguir, por onde for\nQuero estar junto a ti"
+      ]
+    },
+    {
+      "sourceNumber": 77,
+      "title": "Por tanto tempo",
+      "lyricChunks": [
+        "Por tanto tempo me enganei\nPensando que a vida era assim\nF7+ C F7+ G7+\nComo uma linda história de amor sem fim\nMas a verdade um dia apareceu\nRevelando a triste face da realidade\nQue por tanto tempo se escondeu em mim\nAm F7+\nHoje compreendo a razão e o porque\nNem tudo era como eu sempre via\nO amor que estava tão longe, eu não conhecia\nSe fez ausente em mim",
+        "Por tanto tempo te procurei\nPensando que você não estava aqui\nF7+ C F7+ G7+\nPersonagem central desta historia de amor sem fim\nMas na verdade você sempre esteve\nPresente ao meu lado em cada momento\nEstendendo a mão, me mostrando a direção, direção\nAm F7+\nHoje compreendo a razão de você\nEstar aqui sempre ao meu lado\nO seu amor que eu não, eu não conhecia\nSe fez presente em mim,\nse fez presente em mim."
+      ]
+    },
+    {
+      "sourceNumber": 78,
+      "title": "Portão Azul",
+      "lyricChunks": [
+        "Capotraste na 4 casa",
+        "Ficar parado em frente ao portão não faz seus pés tocarem no jardim\nOs passos que me levam são os mesmos que retornarão\nVocê fica aí tentando imaginar como seria do outro lado\nPor não querer perder de vista o que não se perde por esperar",
+        "Ah deixa de evitar o inevitável é, viver na plenitude\nAbra o portão azul, da casa mais bonita (2x)",
+        "G(Riff)\nOlhe para esse jardim\nG(Riff)\nAs cores das flores têm cheiro de paz aqui\nE todos são crianças sem medo e sem lembranças da cidade",
+        "Refrão",
+        "Busque enquanto é tempo de buscar\nEnquanto o sol ainda nasce\nEnquanto há por onde andar\nEnquanto a música ainda toca (2x)",
+        "Refrão (3x)",
+        "Venha ver o jardim, da casa do portão azul\nVenha ver o jardim, da casa do portão azul\nAh laralarala"
+      ]
+    },
+    {
+      "sourceNumber": 79,
+      "title": "Pra todos os efeitos",
+      "lyricChunks": [
+        "Será como um raio, saindo do oriente\nPode ser um dia ou pode ser agora\nComo um ladrão que surge de repente,então\nNinguém sabe o dia nem a hora",
+        "Será tão visível pro mundo inteiro\nTudo que ficou, ficou pra trás\nA espera de uma noiva pelo cordeiro e depois\nNão terá tristezas nunca mais",
+        "Eu olho para os céu já são tantos os sinais\nNão sei se pros meus dias ou pros meus filhos\nPra todos os efeitos eu vivo preparado e em paz\nEu to esperando a Tua volta"
+      ]
+    },
+    {
+      "sourceNumber": 80,
+      "title": "Presta Atenção em Mim",
+      "lyricChunks": [
+        "Até quando vai se esquecer de mim\nSerá que para sempre,\neu busco o teu perdão\nAté quando vou perguntar com minh'alma\nTendo tristeza\ndentro do meu coração\nPreste atenção em mim, me escuta\nIlumina os meus olhos, me livra da morte\nMe leva de volta pro seu amor",
+        "Quando me lembrar de ti na minha cama\nE a noite pensar em você\nOs meus lábios cantarão com alegria\nPorque você é o meu grande auxílio",
+        "Preste atenção em mim, me escuta\nIlumina os meus olhos, me livra da morte\nMe leva de volta pro seu amor"
+      ]
+    },
+    {
+      "sourceNumber": 81,
+      "title": "Quebrantado",
+      "lyricChunks": [
+        "Eu olho para cruz\nE para cruz eu vou\nDo seu sofrer participar\nDa sua obra vou cantar",
+        "Meu salvador\nNa cruz mostrou\nO amor do pai\nO justo Deus",
+        "Pela cruz, me chamou\nGentilmente me atraiu e eu\nSem palavras me aproximo\nQuebrantado por seu amor",
+        "Imerecida vida\nDe graça recebi\nPor sua cruz\nDa morte me livrou",
+        "Trouxe-me a vida\nEu estava condenado\nMas agora pela cruz\nEu fui reconciliado",
+        "Refrão 2x",
+        "Impressionante é o seu amor\nMe redimiu e me mostrou\nO quanto é fiel",
+        "Refrão"
+      ]
+    },
+    {
+      "sourceNumber": 82,
+      "title": "Quem Nos Separará",
+      "lyricChunks": [
+        "Quem nos separará do amor de Cristo?\nSerá tribulação, angústia ou perseguição? 2 x\nFome ou nudez, perigo ou espada....\nPorque estou bem certo, que nem a morte e vida\nNem anjos, nem principados,\nNem coisas do presente e nem do porvir,\nNem poderes, nem alturas, nem profundidade,\nNem qualquer outra criatura poderá nos separar\nDo amor de Deus Que está em Jesus Cristo,\nNosso Senhor, que está em Jesus Cristo.",
+        "Nada, nada poderá nos separar\nNada, nada poderá nos separar\nDo amor de Deus que está em Jesus Cristo,\nNosso Senhor, que está em Jesus Cristo (2x)"
+      ]
+    },
+    {
+      "sourceNumber": 83,
+      "title": "Quero Algo Mais",
+      "lyricChunks": [
+        "Cada dia em sua presença\nQuerendo de ti algo mais\nEu vivo a fé e a esperança\nVivo buscando a tua paz",
+        "Eu mergulho fundo em suas águas\nEu bebo em teus rios, Senhor\nNa fonte de bênçãos que jorra\nDo teu coração de muito amor",
+        "Quero te buscar\nTua glória bastou para mim\nQuero te louvar\nE te adorar até o fim"
+      ]
+    },
+    {
+      "sourceNumber": 84,
+      "title": "Reina em Mim",
+      "lyricChunks": [
+        "Sobre toda a terra Tu és o Rei\nSobre as montanhas e o pôr-do-sol\nUma coisa só meu desejo é:\nVem reinar de novo em mim",
+        "Reina em mim com Teu poder\nSobre a escuridão\nSobre os sonhos meus\nTu és o Senhor de tudo o que sou\nVem reinar em mim, Senhor",
+        "Inter. - C / G / F //",
+        "Sobre o meu pensar, tudo que eu falar\nFaz-me refletir a beleza que há em Ti\nTu és para mim mais que tudo aqui\nVem reinar de novo em mim",
+        "Reina em mim com Teu poder\nSobre a escuridão\nSobre os sonhos meus\nTu és o Senhor de tudo o que sou\nVem reinar em mim, Senhor"
+      ]
+    },
+    {
+      "sourceNumber": 85,
+      "title": "Reunidos Aqui",
+      "lyricChunks": [
+        "Reunidos aqui\nSó pra louvar ao Senhor,\nNovamente aqui,\nEm união.",
+        "Algo bom vai acontecer,\nAlgo bom Deus tem pra nós",
+        "Reunidos aqui\nSó pra louvar o Senhor."
+      ]
+    },
+    {
+      "sourceNumber": 86,
+      "title": "Rookmaaker",
+      "lyricChunks": [
+        "Eu leio Rookmaaker, você Jean-Paul Sartre\nA cidade foi tomada pelos homens\nNa cidade dos homens tem gente que consegue ler\nMas os outros estão néscios pra Ti",
+        "Eu canto Keith Green, você canta o quê?\nA cidade está cheia de sons.\nNa cidade dos homens tem gente que consegue ouvir\nMas os outros estão surdos pra Ti",
+        "Vem, jogando tudo pra fora\nA verdade apressa minha hora\nVem, revela a vida que é nova\nAbre os meus olhos agora",
+        "Eu fico com a escola de Rembrandt\nVocê no dadaísmo de Berlim\nA cidade está cheia de tinta\nNa cidade dos homens tem gente que consegue ver\nMas os outros estão cegos pra Ti",
+        "Eu monto o paradoxo no palco\nVocê anda zombando da Cruz.\nA cidade está cheia de atores\nNa cidade dos homens tem gente que consegue dizer\nMas os outros estão mudos pra Ti",
+        "Vem, jogando tudo pra fora\nA verdade apressa minha hora\nVem, revela a vida que é nova\nAbre os meus olhos agora",
+        "Toda vez que procuro pra mim algo pra ler\nOuvir, olhar e dizer\nSenhor sabe o que eu quero\nNão me furto a certeza: és a Vida que eu quero"
+      ]
+    },
+    {
+      "sourceNumber": 87,
+      "title": "Salmo 96",
+      "lyricChunks": [
+        "Cantai ao Senhor um cântico novo\nCantai ao Senhor, vós todas as terras\nCantai ao Senhor, bendizei o teu nome\nProclamai a sua salvação",
+        "Anunciai entre as nações a sua glória\nE entre todos os povos as sua maravilhas\nPorque grande é o Senhor\nMui digno de ser louvado\nMais temível do que falsos deuses\nGlória e majestade estão diante dele\nForça e formosura no seu santuário (2x)"
+      ]
+    },
+    {
+      "sourceNumber": 88,
+      "title": "Salmo 100",
+      "lyricChunks": [
+        "Celebrai com júbilo ao Senhor\nVós todos moradores da Terra\nServir ao Senhor com alegria\nApresentai-vos a Ele com cânticos",
+        "Sabei que o Senhor é Deus\nE eterna é a sua bondade\nE a sua fidelidade de geração em geração\nAleluia, gloria e aleluia",
+        "Aleluia, gloria e aleluia\nAleluia, gloria e aleluia\nAleluia, gloria e aleluia."
+      ]
+    },
+    {
+      "sourceNumber": 89,
+      "title": "Salmo 108",
+      "lyricChunks": [
+        "Firme está o meu coração, Oh! Deus\n2 X\nCantarei, entoarei louvores, de toda a minh’alma",
+        "Despertai saltério, despertai oh harpa\nDespertai saltério, despertai oh harpa\nQuero acordar a alva, quero acordar a alva\nRender-te-ei graças entre os povos, oh Senhor\nCantar-te-ei louvores entre as nações\nPorque acima dos céus se eleva a tua misericórdia\nE a tua fidelidade para além das nuvens\nPara além das nuvens, para além\nFirme está, firme está o meu coração, oh! Deus",
+        "Amém, ... amém."
+      ]
+    },
+    {
+      "sourceNumber": 90,
+      "title": "Seja Engrandecido",
+      "lyricChunks": [
+        "Seja engrandecido ó Deus da minha vida\nTu és o Deus da minha salvação\nÉs a minha rocha\nA minha segurança\nMeus lábios sempre te exaltarão",
+        "Aleluia, te louvo\n2 X\nPois sei que sobre todos é Senhor",
+        "( 2ª passagem )",
+        "Aleluia, Aleluia, Aleluia\n2 X\nLouvemos ao Senhor."
+      ]
+    },
+    {
+      "sourceNumber": 91,
+      "title": "Sempre Mais",
+      "lyricChunks": [
+        "Ele diz que nada nessa vida lhe distrai\nOs dias nascidos, sempre tão iguais\nNo tempo que desfaz\nOs sonhos deixados para trás",
+        "Outra vez, não tem mais um tostão pra dispensar\nCom seu nome sujo na praça não tem mais\nEm que buscar a paz?\nQuem poderá sofrer no seu lugar",
+        "Sempre viu, que na verdade\num sonho pede mais\nUm passo no escuro",
+        "Sempre mais,\nque um mundo com seu louco julgo\nÉ ter você",
+        "Se arruinou, atrás das seduções de um falso amor\nTrocando um sempre junto, por poucos segundos\nMas alguém solta a pedra\nSe nem ele, quem mais vai te julgar",
+        "Eu não vou mais, aceitar as cartas desse jogo\nSe eu disser, que caminhar faz o caminho"
+      ]
+    },
+    {
+      "sourceNumber": 92,
+      "title": "Senhor te Quero",
+      "lyricChunks": [
+        "Eu te busco, te procuro oh Deus\nNo silêncio tu estás\nEu te busco, toda hora espero em ti,",
+        "revela-te a mim\nConhecer-te eu quero mais...\nSenhor te quero\nQuero ouvir tua voz\nSenhor te quero mais\nQuero tocar-te, tua face eu quero ver\nSenhor te quero mais\nVou seguindo, para o ALVO eu vou\nA coroa conquistar,\nVou lutando, nada pode me impedir,",
+        "eu vou te seguir\nConhecer-te eu quero mais...",
+        "Refrão"
+      ]
+    },
+    {
+      "sourceNumber": 93,
+      "title": "Sê Valente",
+      "lyricChunks": [
+        "Capotraste na 1 casa",
+        "Bm/11 F#m/11 E\nDesaprendi a ouvir, o som da tua boca, eterno\nBm/11 F#m/11\nQuis segurar no que eu fiz\nMe revirei no passado",
+        "Não sei cantar, vem me ensinar agora\nNão sei calar, deixa eu te ouvir agora",
+        "Bm/11 F#m/11 E\nDesaprendi a encarar a solitude da alma\nNo abandono o pavor, a insustentável fraqueza",
+        "Não sei ficar, ficar sozinho agora\nEu tenho você, mas o meu medo estraga\nO medo estraga, o medo e mais nada",
+        "Lon lon lê lon\nO medo se vai quando...",
+        "E C#m/11\nOuço a voz do alto me dizer:\nSê valente, sê valente!\nE C#m/11\nOuço a voz do alto me dizer:\nSê valente, sê valente!"
+      ]
+    },
+    {
+      "sourceNumber": 94,
+      "title": "Sobradinho",
+      "lyricChunks": [
+        "O homem chega, já desfaz a natureza\nTira gente, põe represa, diz que tudo vai mudar\nO São Francisco lá pra cima da Bahia\nDiz que dia menos dia vai subir bem devagar\nE passo a passo vai cumprindo a profecia do beato que dizia que o Sertão ia alagar",
+        "O sertão vai virar mar, dá no coração\nO medo que algum dia o mar também vire sertão",
+        "Adeus Remanso, Casa Nova, Sento-Sé\nAdeus Pilão Arcado vem o rio te engolir\nDebaixo d'água lá se vai a vida inteira\nPor cima da cachoeira o gaiola vai subir\nVai ter barragem no salto do Sobradinho\nE o povo vai-se embora com medo de se afogar.",
+        "*Refrão*"
+      ]
+    },
+    {
+      "sourceNumber": 95,
+      "title": "Sol de Sonrizal",
+      "lyricChunks": [
+        "Lá na cidade a cor da moda agora é cinza\nCoração cinza, amor cinza, terno cinza\nAqui no mato a cor da moda é o arco-íris\nGreen blue laranja cor de cor ao natural\nAté fumaça consumir sua cabeça\nTem muita idéia sugerindo um visual\nMas não pense que este sonho é verdadeiro\nEsse seu mundo iluminado pelo sol",
+        "De sonrizal, au au au au au au au (4x)\nFalta do verde vai fazer chover pra cima\nNuvens de aço soltam pingos de metal\nO amor de um operário esquecido\nSob as bases de um parque industrial\nLá na cidade já tem rio pedindo água\nPulando cedo do seu leito pra fugir\nNa esperança de não entrar pelo cano\nChegar no mar antes de se poluir\nEm edifícios que correm batendo palmas\nOfuscados pela luzes de néon\nAs avenidas que se vão em paralelas\nNunca se encontram pra poderem conversar\nSinceramente não ligue para o que eu digo\nSão só palavras de um ser dito normal",
+        "Que passa o tempo passando tempo com a vida\nMas que acredita na existencia desse sol\nDe sonrizal, au au au au au au au (4x)."
+      ]
+    },
+    {
+      "sourceNumber": 96,
+      "title": "Swing Low, Sweet Chariot",
+      "lyricChunks": [
+        "Swing low, sweet chariot Coming for to carry me home Swing low, sweet chariot Coming for to carry me home\nI looked over Jordan and what did I see?\nComing for to carry me home\nA band of angels coming after me",
+        "Coming for to carry me home\n(2x)"
+      ]
+    },
+    {
+      "sourceNumber": 97,
+      "title": "Te Conhecer",
+      "lyricChunks": [
+        "Tudo o que quero está em Ti\nToda a minha vida eu Te entrego\nPois não há outro além de Ti\nTudo o que eu possa conquistar\nNão se compara a Tua presença\nNem ao prazer de te adorar",
+        "Dias vêm, dias vão\nE em meu coração\nSó aumenta o desejo\nDe Te encontrar\nAgradecido eu sou\nPelo que já recebi\nMas não estou satisfeito\nEu quero mais",
+        "Te conhecer e prosseguir em Te conhecer\nEste é o alvo da minha vida Senhor\nTe conhecer e prosseguir em Te conhecer\nÉ tudo o que eu quero pra minha vida\nSenhor",
+        "Eu quero Te ver como nunca Te vi\nTocar-Te e sentir Tuas mãos me tocar\nPodes fazer em mim o que tens que fazer\nQuero ser segundo o Teu coração",
+        "\\[Refrão\\]"
+      ]
+    },
+    {
+      "sourceNumber": 98,
+      "title": "Te Louvo em Verdade",
+      "lyricChunks": [
+        "Mesmo na tempestade, mesmo que se agite o mar\nTe Louvo,Te louvo em verdade.",
+        "Mesmo longe dos meus, mesmo na solidão\nTe Louvo,Te Louvo Em verdade.",
+        "Pois somente tenho a ti, tu és a minha Herança.\nTe Louvo,Te Louvo em verdade.(2x)",
+        "Mesmo que me falte as palavras\nMesmo que eu não saiba louvar\nTe Louvo,Te Louvo em verdade.",
+        "Mesmo que me falte as palavras\nMesmo que eu não saiba louvar\nTe Louvo,Te Louvo em verdade.\n.\nPois somente tenho a ti, tu és a minha Herança.\nTe Louvo,Te Louvo em verdade.(2x)"
+      ]
+    },
+    {
+      "sourceNumber": 99,
+      "title": "Tempo de Louvor",
+      "lyricChunks": [
+        "Hoje é tempo de louvar a Deus\nEm nós agora habita o teu Espírito\nEntão é só cantar e a Cristo exaltar\nE sua glória encherá este lugar",
+        "Vem louvar,vem louvar (4x)",
+        "No meio dos louvores Deus habita\nÉ seu prazer cumprir o que nos diz\nEntão é só cantar e a Cristo exaltar\nE sua glória encherá este lugar",
+        "Vem louvar, vem louvar",
+        "Hoje é tempo de louvar a Deus\nEm nós agora habita o teu Espírito\nEntão é só cantar e a Cristo exaltar\nE Sua glória encherá este lugar",
+        "Vem louvar, vem louvar"
+      ]
+    },
+    {
+      "sourceNumber": 100,
+      "title": "Tento te Encontrar",
+      "lyricChunks": [
+        "As vezes me sinto tão só, me da\nvontade de chorar\nÉ um sentimento estranho,\né difícil de explicar",
+        "E quando eu sinto o vazio,\neu tento compreender\nPor que as coisas são assim\nFecho os meus olhos\neu quero entender,\no que está aqui dentro de mim",
+        "Tento te encontrar\nem algum lugar,\nno alto das nuvens no azul do mar\nNão posso te ver,\nmais posso sentir, no meu coração que você está aqui",
+        "E toda a dor começa a passar\ndentro do meu coração\nAgora que ti conheci\nnão vivo mais na solidão",
+        "Então fecho os meus olhos, consigo compreender\nJá não me sinto mais tão só\nE a minha vida junto com você\npode ser muito melhor",
+        "\\[Refrão\\]"
+      ]
+    },
+    {
+      "sourceNumber": 101,
+      "title": "Tributo à Amizade",
+      "lyricChunks": [
+        "O céu escureceu, há estrelas a brilhar\nA lua já surgiu, iluminou, iluminou\nO meu caminho que era tão incerto\nE a mão do amigo me mostrou",
+        "Mão cheia de amor, cheia de carinho\nDerramando amizade no meu coração\nQue renasceu, que renasceu\nEm cada olhar brilha o amor",
+        "Dentro de uma lágrima a rolar, a rolar\nEm cada rosto ve se a esperança\nDe um dia se reencontrar\nMuito obrigado por sua amizade",
+        "Leve ao partir o nosso amor\nQue nunca acabará, transbordará."
+      ]
+    },
+    {
+      "sourceNumber": 102,
+      "title": "Triunfo do Rei",
+      "lyricChunks": [
+        "O glorioso rei dos reis",
+        "Que em humilde forma de homem se fez",
+        "Pra nos revelar seu desejo em perdoar",
+        "E ao mundo todo salvar",
+        "Se esvaziou e como servo andou",
+        "E a multidão ele conquistou",
+        "Muito ensinou e milagres fez",
+        "Até que o grande dia chegou",
+        "Foi preso e condenado a cruz",
+        "Várias vezes açoitado",
+        "Escarnecido e humilhado",
+        "Então no calvário chegou",
+        "Momentos difíceis passou",
+        "Da humanidade os pecados levou",
+        "E quando finalmente expirou",
+        "(Bb7M C7M D D7M)",
+        "Na cruz Ele expressou seu amor",
+        "Na cruz o Rei dos reis triunfou",
+        "Na cruz Ele expressou seu amor",
+        "Na cruz o Rei dos reis triunfou"
+      ]
+    },
+    {
+      "sourceNumber": 103,
+      "title": "Tu és bem-vindo",
+      "lyricChunks": [
+        "Tu és bem- vindo ao nosso meio\nDeus bendito, eterno pai (2x)",
+        "Tua presença nos alegra\nTua bondade nos atrai",
+        "Teus filhos, somos o teu povo\nAqui reunidos, vem Senhor\nDai-nos beber teu vinho novo\nReceba em troca nosso amor",
+        "Tu és bem- vindo ao nosso meio\nCristo, filho de Davi (x2)",
+        "Servi-te sempre é nosso anseio\nDediquemo-nos a ti (x2)",
+        "Teus servos somos co-herdeiros\nTeus mandamentos, nossa luz\nTu és perfeito, és o primeiro\nAmado Deus, Senhor Jesus",
+        "Tu és bem -vindo ao nosso meio\nSanto Espírito de amor (2x)",
+        "Que lanças fora todo medo\nVero Deus consolador (2x)",
+        "Selados fomos com teu selo\nGarantas nossa redenção\nVem nos encher de santo zelo\nAquece a nossa comunhão",
+        "Consolador, Senhor Jesus, eterno Pai\nAmém, amém, a… mém"
+      ]
+    },
+    {
+      "sourceNumber": 104,
+      "title": "Tu és Santo",
+      "lyricChunks": [
+        "Tu és Santo (Tu és Santo)\nPoderoso (Poderoso)\nTu és digno (Tu és digno)\nDe adoração (De adoração)",
+        "Eu te sigo (Eu te sigo)\nEu te louvo (Eu te louvo)\nPara sempre (Para sempre)\nTe amarei (Te amarei)",
+        "Eu canto e louvo\nAo Rei que é digno\nEu canto e adoro\nDiante dele eu me prostro\nE eu canto e louvo\nAo Rei que é digno\nEu canto e adoro\nDiante dele eu me prostro",
+        "Tu és o Senhor, tu és Rei dos reis\nEle é o pai de amor poderoso Deus\nÉs Emanuel, És o Grande Eu Sou\nEle é o cordeiro que me salvou",
+        "Ele vivo está, Ele ressurgiu\nSempre reinará, Ele sempre existiu\nEle é o alfa e ômega o iniciou e o fim\nSalvador e Messias, amigo pra mim",
+        "Príncipe da paz só por ele eu viverei!"
+      ]
+    },
+    {
+      "sourceNumber": 105,
+      "title": "Uma Chance Para Mudar",
+      "lyricChunks": [
+        "A [E/G#](https://www.cifraclub.com.br/resgate/vou-me-lembrar/#) F#m [F#m7/E](https://www.cifraclub.com.br/resgate/vou-me-lembrar/#) D D/C#\nEm busca ou não de algo distante Encontro mais perto num instante Importante,\nseria o bastante? Resposta para o meu coração",
+        "A [E/G#](https://www.cifraclub.com.br/resgate/vou-me-lembrar/#) F#m [F#m7/E](https://www.cifraclub.com.br/resgate/vou-me-lembrar/#) D D/C#\nSim, é o caminho e por ele eu quero passar Mais que um momento, o\npreenchimento Solução para um sofrimento",
+        "A [E/G#](https://www.cifraclub.com.br/resgate/vou-me-lembrar/#)\nAlguém que nos permite sonhar\nF#m [F#m7/E](https://www.cifraclub.com.br/resgate/vou-me-lembrar/#) D\nNuma grande amizade pra sempre confiar\nO amor refletido em todo lugar",
+        "A [E/G#](https://www.cifraclub.com.br/resgate/vou-me-lembrar/#) F#m [F#m7/E](https://www.cifraclub.com.br/resgate/vou-me-lembrar/#) D D/C#\nUma chance para mudar (X2)",
+        "Um encontro inesquecível\nQue marcou a minha vida",
+        "Um momento mágico de amor\nintenso e imprevisível",
+        "Refrão"
+      ]
+    },
+    {
+      "sourceNumber": 106,
+      "title": "Um Dia a Mais",
+      "lyricChunks": [
+        "Agora eu quero te dizer\nVocê não vai me convencer\nQue não existe razão pra se viver\nQue tudo isso é em vão, não tem por quê",
+        "Agora eu quero entender\nVocê vai ter que me explicar\nO que te faz levantar toda manhã\nTe faz seguir e tentar outro divã",
+        "O que te faz viver\nO que te faz amar\nO que te faz querer",
+        "Um dia a mais sob a luz do sol\nUm dia pra tentar encontrar\nO amor que traz a vida e o farol\nPra noite escura iluminar",
+        "Agora eu quero ver você\nMudar o mundo sem querer\nDeixando a vida passar e sem saber\nTentando continuar em seu clichê",
+        "Agora tudo pode ser\nMelhor do que se pode ver\nE a liberdade está em perceber\nQue a vida tem muito mais pra oferecer\nO que te faz viver\nO que te faz amar\nO que te faz querer",
+        "Um dia a mais sob a luz do sol\nUm dia pra tentar encontrar\nO amor que traz a vida e o farol\nPra noite escura iluminar"
+      ]
+    },
+    {
+      "sourceNumber": 107,
+      "title": "Vaidade",
+      "lyricChunks": [
+        "Sou a criança que chorou logo ao nascer\nO velho homem que morreu sem perceber\nEu sou o pó que se levanta de manhã e à noite, se foi",
+        "Sou a vontade incontrolável de chorar\nA liberdade indesejável de errar\nEu sou um pouco menos do que eu quero\nE muito mais do que não",
+        "Sou o desejo incorrigível de sorrir\nA busca tão indiscutível por sentir\nUm incompleto irresponsável\nPronto pra te dizer sim",
+        "Um hábito inútil, sem sentido, um vapor\nUm indiscreto transitório, um louco sem pudor",
+        "*Mas a vida ainda vale a pena*\n*A vida ainda vale a pena*",
+        "Eu sou o livro cuja capa não se pode ler\nA dor e toda graça do que é viver\nEu sou o que sobrou de uma lembrança\nA arrogância de ser",
+        "Sou egoísta e tento te dizer que não\nO meu cinismo só revela a omissão\nDe quem assiste a um desfile triste\nUm clichê em vão",
+        "A vaidade das vaidades, um vazio sem fim\nA busca da realidade é o que me trouxe aqui",
+        "\\[Refrão\\]"
+      ]
+    },
+    {
+      "sourceNumber": 108,
+      "title": "Vaso Novo",
+      "lyricChunks": [
+        "Eu quero ser\nSenhor amado\nComo um vaso\nNas mãos do oleiro",
+        "Quebra a minha vIda\nE faze-a de novo\nEu quero ser, eu quero ser\nUm vaso novo."
+      ]
+    },
+    {
+      "sourceNumber": 109,
+      "title": "Vem me Socorrer",
+      "lyricChunks": [
+        "Não tenho um tom\nNão tenho palavras\nNão tenho um acorde que\nMe socorra agora\nTudo foi embora\nSó tenho você",
+        "Havia um silêncio\nQue mostrou os meus vícios\nMe agarro contigo\nVem me socorra agora\nTudo foi embora\nSó tenho você amor\nAgora",
+        "E essa não é mais uma canção de amor\nNão, não, não",
+        "Eu canto pra Ti\nSei onde estou\nOlhando pra mim posso saber\nQue nada sou",
+        "Eu grito pra Ti oh, Deus\nVem me socorrer\nOlhando pra mim posso saber\nQue nada posso fazer (2X)"
+      ]
+    },
+    {
+      "sourceNumber": 110,
+      "title": "Vou me Lembrar",
+      "lyricChunks": [
+        "`E A`\n`Lembre-se de quem bebeu do fel amargo de uma taça`\n`E A`\n`Que ainda existe quem torça pra assistir a uma desgraça`\n`E A`\n`E dos fariseus, que engordam com aquilo que é nosso`\n`E A`\n`E dos mercenários que cobram pra nos dar o que é de graça`",
+        "`C#m A`\n`Lembre-se de quem gera das entranhas o Seu povo`\n`C#m A`\n`Que valemos mais do que o mundo inteiro com o seu ouro`\n`C#m A -` [E11/G#](https://www.cifraclub.com.br/resgate/vou-me-lembrar/#) `- F#m B7 E`\n`Que aquele sacrifício, é vivo e permanece sobre todos nós para sempre`",
+        "`E A`\n`Pra sempre`",
+        "`E A`\n`Lembrem-se do pão que nunca nos faltou em meio à seca`\n`E A`\n`De quem multiplicou e faz com que nenhum dos Seus se perca`\n`E A`\n`Que nunca foi alguém de carne e osso que nos fez mais nobres`\n`E A`\n`Que não há mais ninguém melhor do que Alguem que se fez pobre`",
+        "`C#m A`\n`Lembre-se de quem nos deu o próprio sangue como um selo`\n`C#m A`\n`Que homens vão e vêm mas Ele permanece eternamente`\n`C#m A -` [E11/G#](https://www.cifraclub.com.br/resgate/vou-me-lembrar/#) `- F#m B7 E`\n`Que Aquele que desceu, é o mesmo que subiu e que nos levará pra sempre`",
+        "`Eu vou me lembrar, de não me esquecer`\n`C#m`\n`De tudo o que eu fiz`\n`B A E`\n`E sempre acreditar que o que me faltar`\n`F#m`\n`Deus já me deu`\n`C#m`\n`E pelo que eu vivi`\n`B A`\n`Sempre glorificá-Lo`",
+        "`E F#m`\n`Eu vou me lembrar que mesmo assim`\n`C#m`\n`Eu nada sou`\n`B A`\n`E sempre acreditar que`\n`E`\n`Quando eu morrer`\n`F#m`\n`Eu vou viver`",
+        "`C#m `\n`E, sem parar`\n`B A E`\n`Pra sempre glorificar o meu Deus`"
+      ]
+    }
+  ]
+}

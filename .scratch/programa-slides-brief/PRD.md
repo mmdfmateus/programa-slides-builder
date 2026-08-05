@@ -162,11 +162,17 @@ Research: [03-vercel-data-store](./research/03-vercel-data-store.md)
 
 Still fog — decide during implementation only if they come up:
 
-- Seeding the library from existing Canva/PDF decks  
 - Portable backup/export/import of library + Programs  
-- Desktop-first vs strong mobile prep UX  
+- Prep surface: desktop-first vs strong mobile prep UX  
 - Moment variants beyond a single marker slide  
 - Program **duplicate** (nice-to-have)
+
+### Song library seed (ready for implementation)
+
+- **Source:** COMU *Livrinho de cifras* (guitar chords booklet), copied to `data/sources/livrinho-de-cifras.md`  
+- **Seed file:** `data/song-library-seed.json` — ~110 songs with chords stripped; heuristic `lyricChunks`  
+- **Regenerate:** `python3 scripts/seed-from-cifras.py`  
+- **Import:** on first deploy / migration, load seed into Neon `songs` + `lyric_chunks` (idempotent upsert by title or sourceNumber). Operator can fix chunks in Biblioteca afterward — auto-chunking is not perfect.
 
 ## 12. Out of scope (reminders)
 

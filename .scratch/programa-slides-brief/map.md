@@ -25,8 +25,7 @@ A build-ready product brief for a single-operator web app that assembles COMU JO
 
 ## Not yet specified
 
-- Whether/how to seed the song library from existing Canva decks or past PDFs.
-- Backup / export / import of the library and programas as portable files.
+- Portable backup / export / import of the library and programas as portable files.
 - Prep surface: desktop-first vs needing to work well on phone/tablet.
 - Momento variants beyond a single marker slide (e.g. multiple named moments in one section).
 
