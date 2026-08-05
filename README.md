@@ -1,11 +1,22 @@
 # programa-slides-builder
 
-Wayfinding / product-brief effort for a COMU JOVEM worship **programa** slideshow builder.
+Web app to assemble COMU JOVEM worship **programas** and export projection PDFs.
 
-- **PRD (build-ready):** [`.scratch/programa-slides-brief/PRD.md`](.scratch/programa-slides-brief/PRD.md)
-- **Song seed (from cifras, chords stripped):** [`data/song-library-seed.json`](data/song-library-seed.json)
-- Map: [`.scratch/programa-slides-brief/map.md`](.scratch/programa-slides-brief/map.md)
-- Domain: [`CONTEXT.md`](CONTEXT.md)
-- Tracker: [docs/agents/issue-tracker.md](docs/agents/issue-tracker.md)
+- **PRD:** [`.scratch/programa-slides-brief/PRD.md`](.scratch/programa-slides-brief/PRD.md)
+- **Domain:** [`CONTEXT.md`](CONTEXT.md)
+- **Song seed:** [`data/song-library-seed.json`](data/song-library-seed.json)
 
-Implementation is a later round — start from the PRD.
+## Dev
+
+```bash
+npm install
+npm run dev
+```
+
+Open [http://localhost:3000](http://localhost:3000). Without `DATABASE_URL`, data lives in local PGlite (`.data/`). First Biblioteca/Programas load seeds ~110 songs from the cifras JSON.
+
+For Neon (Vercel production): set `DATABASE_URL` (see `.env.example`).
+
+## Stack
+
+Next.js · shadcn · Drizzle · Neon (or local PGlite) · `@react-pdf/renderer`
