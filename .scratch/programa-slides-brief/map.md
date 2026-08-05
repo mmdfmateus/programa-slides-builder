@@ -20,6 +20,7 @@ A build-ready product brief for a single-operator web app that assembles COMU JO
 - [Canva interop options](issues/02-canva-interop-options.md) — PDF primary; v1 = manual Canva upload; later Connect Design Import; defer Autofill/Apps SDK.
 - [Slide layout system](issues/05-slide-layout-system.md) — COMU style (orange/purple/white); layouts: simple opening, title-chip, lyric, empty-orange blank; not pixel-exact.
 - [Library and programa flows](issues/06-library-and-programa-flows.md) — Biblioteca CRUD; Program editor = draggable blocks + pickers only; 1 fixed blank for Recados/Brincadeira; minimal autosave lifecycle; duplicate nice-to-have.
+- [Prioritize Canva path](issues/07-prioritize-canva-path.md) — v1 = PDF Export + documented manual Canva upload; Connect Design Import later; no Autofill/Apps SDK/PPTX in v1.
 
 ## Not yet specified
 
