@@ -10,7 +10,7 @@ A build-ready product brief for a single-operator web app that assembles COMU JO
 - Language rule: English for code/data and `CONTEXT.md` canonical terms; PT-BR for all user-facing copy.
 - UI: use **shadcn** for components and composition; treat `/Users/mateus/Documents/repos/competitors-radar` as the reference repo for patterns (setup, component usage, composition).
 - Tracker: local-markdown under `.scratch/` — see `docs/agents/issue-tracker.md`.
-- Plan, don't implement: this map produces the brief, not the app.
+- Plan, don't implement: this map produces the brief, not the app. **Destination reached:** [PRD.md](PRD.md).
 
 ## Decisions so far
 
@@ -21,13 +21,13 @@ A build-ready product brief for a single-operator web app that assembles COMU JO
 - [Slide layout system](issues/05-slide-layout-system.md) — COMU style (orange/purple/white); layouts: simple opening, title-chip, lyric, empty-orange blank; not pixel-exact.
 - [Library and programa flows](issues/06-library-and-programa-flows.md) — Biblioteca CRUD; Program editor = draggable blocks + pickers only; 1 fixed blank for Recados/Brincadeira; minimal autosave lifecycle; duplicate nice-to-have.
 - [Prioritize Canva path](issues/07-prioritize-canva-path.md) — v1 = PDF Export + documented manual Canva upload; Connect Design Import later; no Autofill/Apps SDK/PPTX in v1.
+- [Write product brief](issues/08-write-product-brief.md) — Build-ready PRD at [PRD.md](PRD.md).
 
 ## Not yet specified
 
 - Whether/how to seed the song library from existing Canva decks or past PDFs.
 - Backup / export / import of the library and programas as portable files.
 - Prep surface: desktop-first vs needing to work well on phone/tablet.
-- Framework details beyond Vercel + shadcn + Neon + `@react-pdf/renderer` (e.g. Next.js vs other) — may still need a brief line.
 - Momento variants beyond a single marker slide (e.g. multiple named moments in one section).
 
 ## Out of scope
