@@ -1,4 +1,7 @@
+"use client";
+
 import Link from "next/link";
+import { usePathname } from "next/navigation";
 import { Toaster } from "@/components/ui/sonner";
 import { buttonVariants } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
@@ -8,6 +11,19 @@ export function AppShell({
 }: {
   children: React.ReactNode;
 }) {
+  const pathname = usePathname();
+  // Prototype builder owns the full viewport — hide shell chrome to avoid overlap.
+  const isProgramBuilder = /^\/programas\/[^/]+$/.test(pathname ?? "");
+
+  if (isProgramBuilder) {
+    return (
+      <div className="flex min-h-full flex-col">
+        <main className="min-h-full flex-1">{children}</main>
+        <Toaster />
+      </div>
+    );
+  }
+
   return (
     <div className="flex min-h-full flex-col">
       <header className="border-b bg-background">

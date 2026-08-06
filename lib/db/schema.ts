@@ -39,7 +39,6 @@ export type SectionPayload = {
   subtitle?: string;
   songId?: string;
   title?: string;
-  label?: string;
 };
 
 export const sections = pgTable("sections", {

@@ -28,7 +28,6 @@ export type ExpandableSection = {
     subtitle?: string;
     songId?: string;
     title?: string;
-    label?: string;
   };
   song?: { title: string; chunks: string[] } | null;
 };
@@ -68,10 +67,6 @@ export function expandProgramToSlides(sections: ExpandableSection[]): Slide[] {
           kind: "titleChip",
           text: section.payload.title?.trim() || "BRINCADEIRA",
         });
-        const label = section.payload.label?.trim();
-        if (label) {
-          slides.push({ kind: "titleChip", text: label });
-        }
         slides.push({ kind: "blank" });
         break;
       }
