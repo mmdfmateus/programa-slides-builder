@@ -1,6 +1,6 @@
 import { readFile } from "node:fs/promises";
 import { join } from "node:path";
-import { count, eq } from "drizzle-orm";
+import { count, eq, asc } from "drizzle-orm";
 import { getDb, newId } from "./index";
 import { lyricChunks, songs } from "./schema";
 
@@ -63,4 +63,27 @@ export async function getSongWithChunks(id: string) {
     .where(eq(lyricChunks.songId, id))
     .orderBy(lyricChunks.position);
   return { ...song, chunks };
+}
+
+export async function listSongsWithChunks() {
+  const db = await getDb();
+  await seedSongsIfEmpty();
+  const allSongs = await db.select().from(songs).orderBy(songs.title);
+  const allChunks = await db
+    .select()
+    .from(lyricChunks)
+    .orderBy(asc(lyricChunks.songId), asc(lyricChunks.position));
+
+  const chunksBySong = new Map<string, string[]>();
+  for (const chunk of allChunks) {
+    const list = chunksBySong.get(chunk.songId) ?? [];
+    list.push(chunk.text);
+    chunksBySong.set(chunk.songId, list);
+  }
+
+  return allSongs.map((song) => ({
+    id: song.id,
+    title: song.title,
+    chunks: chunksBySong.get(song.id) ?? [],
+  }));
 }
